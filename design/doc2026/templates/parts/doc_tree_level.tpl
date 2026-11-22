@@ -25,7 +25,15 @@
         </div>
     {if $doc_has}
         <div id="exp-doc-tree-{$item.node_id}" class="exp-doc-tree-branch"{if not( $doc_open )} data-exp-doc-tree-closed{/if}>
+        {if $doc_open}
         {include uri='design:parts/doc_tree_level.tpl' parent=$item path_ids=$path_ids current_id=$current_id depth=inc( $depth ) max_depth=$doc_max}
+        {else}
+        {* A closed branch holds neither the page shown nor its path, so it is the same on every page: kept once per
+           branch, depth and set of roles (the tree lists only what the reader may read), until a page below it changes *}
+        {cache-block keys=array( 'exp-doc-tree-branch', $item.node_id, inc( $depth ), $doc_max, fetch( 'user', 'current_user' ).role_id_list|implode( ',' ), fetch( 'user', 'current_user' ).limited_assignment_value_list|implode( ',' ) ) subtree_expiry=concat( 'content/view/full/', $item.node_id )}
+        {include uri='design:parts/doc_tree_level.tpl' parent=$item path_ids=array() current_id=0 depth=inc( $depth ) max_depth=$doc_max}
+        {/cache-block}
+        {/if}
         </div>
     {/if}
     </li>
