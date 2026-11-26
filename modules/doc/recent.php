@@ -5,7 +5,7 @@
  * or as an Atom feed with (feed)/atom. The filter form posts; the view answers with a redirect to the same list with
  * the filters as view parameters, so every list has an address of its own and no query string.
  *
- * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.
+ * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  * @package exp_doc
  */

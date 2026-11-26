@@ -6,7 +6,7 @@
  * fetcher. Needs the kernel's expHelpCommitFeed (from the installation's autoload, else the installation three levels
  * above this directory); skipped without it.
  *
- * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.
+ * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  * @package exp_doc
  */

@@ -6,7 +6,7 @@
  *       the node imported from that static file (its source_path), or false; used by the Classic design's quick links,
  *       disclaimer and footer, so their links follow the pages wherever they move
  *
- * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.
+ * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  * @package exp_doc
  */

@@ -15,7 +15,7 @@
  * - Below the breakpoint of the stylesheet the handle is hidden and the side column is a drawer above the content:
  *   the button opens and closes it. Without this script the side column simply stacks above the content.
  *
- * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.
+ * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  */
 

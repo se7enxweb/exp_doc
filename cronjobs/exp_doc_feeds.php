@@ -6,7 +6,7 @@
  * younger than the cache time and a page view never waits for GitHub or the forums (a read takes 0.3 to 4 s, the
  * timeout). A feed that is off is skipped; a failed read keeps the last good list, as a read during a page view does.
  *
- * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.
+ * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  * @package exp_doc
  */

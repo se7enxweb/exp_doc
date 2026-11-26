@@ -16,7 +16,7 @@
  * manual help they are dropped. The pages added (mode new) stay content pages only: the help index knows when a
  * Markdown file last changed (its last commit), not when it was added.
  *
- * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.
+ * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  * @package exp_doc
  */

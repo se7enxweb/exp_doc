@@ -25,7 +25,7 @@
  * name. The vhost configuration reads the view names from this file when it is generated, so a new view answers
  * that redirect instead of itself until the vhost configuration is regenerated: regenerate it after adding a view.
  *
- * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.
+ * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  * @package exp_doc
  */

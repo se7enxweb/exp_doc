@@ -9,7 +9,7 @@
  * Each comment comes back as a hash for the templates: title, author, time, html (the text), original (the comment's
  * own markup in the source), id and children.
  *
- * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.
+ * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  * @package exp_doc
  */

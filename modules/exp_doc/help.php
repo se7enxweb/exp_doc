@@ -4,7 +4,7 @@
  * documentation site for every reader (exphelp/read in the Doc reader role, the doc designs' exphelp templates), so
  * this view answers with a permanent redirect to the same page in exphelp/viewer (exphelp/dashboard without an id).
  *
- * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.
+ * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  * @package exp_doc
  */

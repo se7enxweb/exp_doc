@@ -9,7 +9,7 @@
  *   - stored: back to the page with (comment)/held (it waits for a moderator: the review hold's auto-hold) or
  *     (comment)/published, at the comments.
  *
- * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.
+ * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  * @package exp_doc
  */

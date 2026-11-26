@@ -4,7 +4,7 @@
  * (expDocContributorCounts) when something was published since they were last counted, so the page view reads them
  * from the cache file instead of counting over every page. Nothing is done while nothing was published.
  *
- * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.
+ * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  * @package exp_doc
  */

@@ -4,7 +4,7 @@
  * (design:doc/comments.tpl), or as an Atom feed with (feed)/atom. Filters, paging and the feed are view parameters;
  * the filter form posts and is answered with a redirect to the list's own address.
  *
- * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.
+ * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  * @package exp_doc
  */

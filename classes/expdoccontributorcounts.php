@@ -14,7 +14,7 @@
  *   counts were last counted (the template-block expiry every publish sets), so they follow a publish within one run;
  * - a page view counts only when there is no file yet (a new installation, a cleared cache directory).
  *
- * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x. All rights reserved.
+ * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
  * @package exp_doc
  */
