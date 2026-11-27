@@ -194,6 +194,11 @@ LandingTitle=Exponential Documentation
 # The landing heading after the official logo, which stands for the word "Exponential" (named so for screen readers)
 LandingHeading=Documentation
 LandingText=Install, configure, extend and run Exponential: manuals for every version, tutorials, FAQ and the extensions.
+# Documentation sites paired with this one (2026-11-26): the docs of a brand live at doc.<brand domain>. One line names
+# them all, in the footer and under the front page's search (exp_doc/pair_sites.tpl): PairSelf is this site, PairSites[]
+# the others, each "<url>;<name>". Empty PairSites[]: no line.
+PairSelf=
+PairSites[]
 # The last box of the front page's Manuals (Modern): the upgrade guides, at this path below the site's root; empty: none
 UpgradeGuidesPath=exponential/upgrading
 # The products of the front page, in this order: "<path below the site's root>;<name>;<one line>[;<status>]".

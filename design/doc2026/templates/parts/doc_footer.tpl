@@ -25,6 +25,7 @@
             </ul>
         </div>
     </div>
+    {include uri='design:exp_doc/pair_sites.tpl' class='exp-doc-runs-on'}
     <p class="exp-doc-runs-on">{'Runs on Exponential %version'|i18n( 'design/doc2025', '', hash( '%version', concat( fetch( 'setup', 'major_version' ), '.', fetch( 'setup', 'minor_version' ), '.', fetch( 'setup', 'release' ) )|wash ) )}</p>
 </footer>
 {undef $doc_license $doc_people}
