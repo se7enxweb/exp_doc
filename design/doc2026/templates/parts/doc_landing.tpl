@@ -12,7 +12,7 @@
      the same cards with the Supported badge where it applies;
    - right below the products, "Start where you are" (exp_doc/landing_start.tpl), the line to the help center's audiences, then
      "Grow from user to developer" (exp_doc/landing_grow.tpl, the help center's own band);
-   - the recently changed and added pages, comments, ratings, the help's recent Markdown changes and the latest
+   - the recently changed pages (content and the help's Markdown pages by date) and added pages, comments, ratings, the help's recent Markdown changes and the latest
      commits of Exponential (exp_doc/help_recent_changes, help_commits), the Share forums' newest posts
      (exp_doc/forum_activity), and the most read pages (the kernel's own view
      counts from the server, not Google Analytics), each in an .a4-help-support box; the recently changed and added pages are one
@@ -93,14 +93,14 @@
 {if fetch( 'exp_doc', 'help_report' )}{include uri='design:exp_doc/landing_start.tpl' framed=true()}{include uri='design:exp_doc/landing_grow.tpl'}{/if}
 
 <div class="exp-doc-landing-columns">
-{cache-block keys=array( fetch( 'user', 'current_user' ).role_id_list|implode( ',' ), fetch( 'user', 'current_user' ).limited_assignment_value_list|implode( ',' ) ) expiry=7200}{def $doc_recent = fetch( 'content', 'tree', hash( 'parent_node_id', $node.node_id,
-                                                    'class_filter_type', 'include', 'class_filter_array', ezini( 'ModernSettings', 'PageClasses', 'exp_doc.ini' ),
-                                                    'sort_by', array( 'modified', false() ), 'limit', 8 ) )}{if $doc_recent|count}
+{* "Recently changed": the list of the view doc/recent (fetch exp_doc/recent_pages, mode changed): the content pages and
+   the help's Markdown pages merged by date, a Markdown page by its last commit *}
+{cache-block keys=array( fetch( 'user', 'current_user' ).role_id_list|implode( ',' ), fetch( 'user', 'current_user' ).limited_assignment_value_list|implode( ',' ) ) expiry=7200}{def $doc_recent = fetch( 'exp_doc', 'recent_pages', hash( 'mode', 'changed', 'limit', 8 ) )}{if $doc_recent|count}
 <section class="a4-help-support exp-doc-landing-section" aria-labelledby="exp-doc-recent-title">
     <h2 id="exp-doc-recent-title" class="a4-h2">{'Recently changed'|i18n( 'design/exp_doc' )}</h2>
     <ol class="a4-plain exp-doc-landing-list">
     {foreach $doc_recent as $doc_item}
-        <li><a href={$doc_item.url_alias|ezurl}>{$doc_item.name|wash}</a> <span class="a4-meta">{$doc_item.object.modified|l10n( 'shortdate' )}</span></li>
+        <li><a href={$doc_item.url|ezurl}>{$doc_item.title|wash}</a> <span class="a4-meta"><time datetime="{$doc_item.modified|datetime( 'custom', '%Y-%m-%dT%H:%i:%s' )}">{$doc_item.modified|l10n( 'shortdate' )}</time></span></li>
     {/foreach}
     </ol>
     <p class="exp-doc-landing-more"><a href={ezini( 'RecentSettings', 'Path', 'exp_doc.ini' )|ezurl}>{'See all changes'|i18n( 'design/exp_doc' )}</a></p>

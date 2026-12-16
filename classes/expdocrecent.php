@@ -200,8 +200,8 @@ class expDocRecent
      * @param int $limit
      * @param string $mode changed (newest change first, by the object's modified date) or new (pages newest first by
      *        the date they were first published on this site, the object's published date; historical copies left out)
-     * @param bool $withHelp whether the list without filters takes the help's Markdown pages too (the front page's list
-     *        does not: it has a box of its own for them)
+     * @param bool $withHelp whether the list without filters takes the help's Markdown pages too (the view and the
+     *        front page's "Recently changed" do)
      * @return array array( 'items' => list of entry hashes (see entry() and helpEntry()), 'count' => int )
      */
     public static function fetch( array $filters, $offset, $limit, $mode = 'changed', $withHelp = true )
@@ -523,12 +523,22 @@ class expDocRecent
     /**
      * The front page's lists (fetch exp_doc/recent_pages): the newest entries of a mode, without filters.
      *
+     * Mode changed is the list of the view doc/recent: the content pages and the help's Markdown pages merged by
+     * date (the date of a Markdown page's last commit). The documentation of Exponential is written as Markdown in
+     * the kernel and arrives with each update of the checkout; a list of the content pages alone stood still at the
+     * last edit in the CMS (2026-11-26) while new documentation shipped every day.
+     *
      * @param string $mode changed or new
      * @param int $limit
      * @return array array( 'result' => entries of fetch() )
      */
     public static function latest( $mode, $limit )
     {
+        if ( $mode !== 'new' && self::helpAvailable() )
+        {
+            $page = self::fetch( array(), 0, max( 1, (int)$limit ), 'changed', true );
+            return array( 'result' => $page['items'] );
+        }
         // fetch() without its count: the list never says how many there are, and the count is a query over every
         // page of its own
         $query = self::contentQuery( array(), $mode === 'new' ? 'new' : 'changed' );
