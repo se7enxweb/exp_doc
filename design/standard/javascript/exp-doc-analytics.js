@@ -14,6 +14,10 @@
  * - withdrawn (the footer's "Cookie settings"): Consent Mode is set to denied and Google's opt-out switch is set
  *   for the container and its measurement ids at once, so the tag already in the page sends nothing more, Google's
  *   cookies (_ga, _ga_<id>, _gid, _gat*) are deleted, and the next page loads nothing from Google.
+ *
+ * The Scarf usage pixel (exp_doc/scarf_pixel.tpl, an image kept inert in <template id="exp-doc-scarf-pixel">) belongs
+ * to the same category: it is copied into the page once, on the first load(), so it is requested only with consent,
+ * at most once per page, and never before the choice or after "Reject all".
  */
 (function () {
     'use strict';
@@ -49,8 +53,20 @@
         document.body.appendChild(script);
     }
 
+    var scarfShown = false;
+
+    function showScarfPixel() {
+        var holder = document.getElementById('exp-doc-scarf-pixel');
+        if (scarfShown || !holder || !holder.content) {
+            return;
+        }
+        scarfShown = true;
+        document.body.appendChild(document.importNode(holder.content, true));
+    }
+
     function load() {
         granted = true;
+        showScarfPixel();
         disabled.splice(0).forEach(function (id) {
             window['ga-disable-' + id] = false;
         });
