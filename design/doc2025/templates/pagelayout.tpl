@@ -128,6 +128,7 @@
 {if $doc_help}<script type="module" src={'javascript/exp-doc-resizer.js'|ezdesign}></script>{/if}
 <script type="module" src={'javascript/exp-doc-rating.js'|ezdesign}></script>
 {include uri='design:exp_doc/analytics.tpl'}
+{include uri='design:exp_doc/scarf_pixel.tpl'}
 </body>
 </html>
 {undef $doc_root_id $doc_path $doc_seen $doc_node_id $doc_is_front $doc_is_product $doc_help $doc_side_open $doc_confluence}
