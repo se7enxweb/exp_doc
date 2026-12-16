@@ -408,11 +408,15 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Statistics (Google Analytics)</source>
+        <source>Statistics (Google Analytics, Scarf)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Google Analytics, loaded through Google Tag Manager (%id), counts visits and shows us which pages are read: the pages you open, the page you came from, your browser, device and screen size, and your approximate location derived from your IP address. Google processes the data for us and may transfer it to the USA. It sets the cookies _ga and _ga_* for up to 2 years. Off until you turn it on; when you turn it off again, Google is no longer loaded and these cookies are deleted.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Scarf (Scarf Systems, Inc., USA) receives one image request per page with your IP address, browser user agent and the page you came from, and gives us aggregate statistics about the use of Exponential and the companies that use it. It sets no cookie. Off until you turn it on.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
