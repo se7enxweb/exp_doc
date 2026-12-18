@@ -202,6 +202,9 @@ PairSites[]
 # More sections at the end of the front page (Modern), before the help center's bottom blocks: templates other
 # extensions provide, as design: URIs, in this order (e.g. design:exp_world/cards.tpl). Empty: none.
 LandingTemplates[]
+# More stylesheets (Modern) for what those templates draw, packed with the design's own in the page head, after them
+# (file names below stylesheets/ of a design, e.g. exp_world.css). Empty: none.
+Stylesheets[]
 # The last box of the front page's Manuals (Modern): the upgrade guides, at this path below the site's root; empty: none
 UpgradeGuidesPath=exponential/upgrading
 # The products of the front page, in this order: "<path below the site's root>;<name>;<one line>[;<status>]".
