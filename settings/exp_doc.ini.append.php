@@ -199,6 +199,9 @@ LandingText=Install, configure, extend and run Exponential: manuals for every ve
 # the others, each "<url>;<name>". Empty PairSites[]: no line.
 PairSelf=
 PairSites[]
+# More sections at the end of the front page (Modern), before the help center's bottom blocks: templates other
+# extensions provide, as design: URIs, in this order (e.g. design:exp_world/cards.tpl). Empty: none.
+LandingTemplates[]
 # The last box of the front page's Manuals (Modern): the upgrade guides, at this path below the site's root; empty: none
 UpgradeGuidesPath=exponential/upgrading
 # The products of the front page, in this order: "<path below the site's root>;<name>;<one line>[;<status>]".

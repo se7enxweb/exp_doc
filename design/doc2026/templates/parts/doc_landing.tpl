@@ -229,5 +229,7 @@
 </section>
 {/if}
 </div>
+{* more sections from other extensions: exp_doc.ini [ModernSettings] LandingTemplates[] (design: URIs) *}
+{foreach ezini( 'ModernSettings', 'LandingTemplates', 'exp_doc.ini' ) as $doc_extra}{include uri=$doc_extra}{/foreach}
 {include uri='design:exp_doc/landing_org.tpl' start=false() about=false()}
 {undef $doc_manuals $doc_popular}
