@@ -79,12 +79,12 @@
                 {if $doc_lines_row|count|ge( 7 )}
                 <tr>
                     <th scope="row" class="exp-doc-lines-generation">{$doc_lines_row.0|wash}</th>
-                    <td>{$doc_lines_row.1|i18n( 'design/exp_doc' )|wash}</td>
-                    <td class="exp-doc-lines-version">{$doc_lines_row.2|i18n( 'design/exp_doc' )|wash}</td>
-                    <td>{$doc_lines_row.3|i18n( 'design/exp_doc' )|wash}</td>
-                    <td>{$doc_lines_row.4|i18n( 'design/exp_doc' )|wash}</td>
-                    <td>{if $doc_lines_supported|contains( $doc_lines_row.5 )}<span class="a4-badge is-ok">{if is_set( $doc_lines_status_names[$doc_lines_row.5] )}{$doc_lines_status_names[$doc_lines_row.5]|wash}{else}{'Supported'|i18n( 'design/exp_doc' )}{/if}</span>{elseif is_set( $doc_lines_status_names[$doc_lines_row.5] )}<span class="a4-badge">{$doc_lines_status_names[$doc_lines_row.5]|wash}</span>{/if}</td>
-                    <td>
+                    <td data-label="{'Release line'|i18n( 'design/exp_doc' )|wash}">{$doc_lines_row.1|i18n( 'design/exp_doc' )|wash}</td>
+                    <td class="exp-doc-lines-version" data-label="{'Newest release'|i18n( 'design/exp_doc' )|wash}">{$doc_lines_row.2|i18n( 'design/exp_doc' )|wash}</td>
+                    <td data-label="{'PHP'|i18n( 'design/exp_doc' )|wash}">{$doc_lines_row.3|i18n( 'design/exp_doc' )|wash}</td>
+                    <td data-label="{'Framework'|i18n( 'design/exp_doc' )|wash}">{$doc_lines_row.4|i18n( 'design/exp_doc' )|wash}</td>
+                    <td data-label="{'Status'|i18n( 'design/exp_doc' )|wash}">{if $doc_lines_supported|contains( $doc_lines_row.5 )}<span class="a4-badge is-ok">{if is_set( $doc_lines_status_names[$doc_lines_row.5] )}{$doc_lines_status_names[$doc_lines_row.5]|wash}{else}{'Supported'|i18n( 'design/exp_doc' )}{/if}</span>{elseif is_set( $doc_lines_status_names[$doc_lines_row.5] )}<span class="a4-badge">{$doc_lines_status_names[$doc_lines_row.5]|wash}</span>{/if}</td>
+                    <td data-label="{'Manuals, API and reference'|i18n( 'design/exp_doc' )|wash}">
                         <ul class="a4-plain exp-doc-lines-links">
                         {foreach $doc_lines_row.6|explode( '|' ) as $doc_lines_pair}
                             {set $doc_lines_link = $doc_lines_pair|explode( '>' )}
