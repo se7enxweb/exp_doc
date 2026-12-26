@@ -151,7 +151,7 @@
     background-color: var(--a4-ok-bg);
     color: var(--a4-ok);
 }
-.exp-doc-tags-status--next {
+.exp-doc-tags-status--written {
     background-color: var(--a4-info-bg);
     color: var(--a4-info);
 }

@@ -14,12 +14,12 @@ hand: they are generated from the installation, so a tag added to the kernel app
 
 | What | Source |
 |---|---|
-| The tags, their families, attributes, outputs, aliases and flags | The kernel's custom tag registry (`expCustomTagRegistry`, Exponential 6.0.15 and later) |
+| The tags, their families, attributes, outputs, aliases and flags | The kernel's custom tag registry (`expCustomTagRegistry`) |
 | The example of a tag | The first `xml` code block below `## Stored form` (or `## Example`) on the tag's page in the help center (`doc/eng-us/customtags/<id>.md` or `doc/eng-us/reference/custom-tags/<id>.md`, or one folder below either). A tag without a page gets an example built from its definition: each attribute with its default, or a valid value of its type |
 | The rendered outputs | The example rendered live through the kernel's XHTML output handler in the output contexts `web`, `email`, `print` and `feed`, and the structured form the REST and GraphQL APIs give |
 | The roadmap | `share/customtags/roadmap.json`; the status of each tag is worked out live against the registry |
 
-Before the kernel has the custom tag library, both pages say that the library is part of Exponential 6.0.15.
+Before the kernel has the custom tag library, the gallery says that the library is in development.
 
 ## The pages
 
@@ -31,9 +31,9 @@ Before the kernel has the custom tag library, both pages say that the library is
   JavaScript, consent facade, schema.org type, aliases), the stored ezxml to type by hand, the attributes with their
   types, defaults and rules, and the example in every output with the HTML each gives. An alias redirects to its tag.
 - **The roadmap** (`/custom-tags/roadmap`): the counts by status, a filter by family and status
-  (`(family)/<family>`, `(status)/available|next|planned`), and the planned tags with their purpose. *Available*: the
-  tag is part of the kernel (it links to its gallery page); *Coming in 6.0.15*: planned for the next release;
-  *Planned*: later.
+  (`(family)/<family>`, `(status)/available|written|planned`), and the planned tags with their purpose. *Available*: the
+  tag is part of the kernel (it links to its gallery page); *Written, in development*: the tag
+  is written and not yet part of the kernel; *Planned*: not written yet.
 
 Every filter is a view parameter, never a query string: the forms post, and the view redirects to the address with
 the filters.
@@ -57,14 +57,14 @@ HEAD requests only.
 ## Updating the roadmap
 
 The plan is kept in the library's planning catalogue. Regenerate the public file from it (public fields only: id,
-label, purpose, family, placement, next release, JavaScript, third-party service, schema.org type, industry kits):
+label, purpose, family, placement, written or not, JavaScript, third-party service, schema.org type, industry kits):
 
 ```bash
-python3 -I bin/python/customtag_roadmap.py <catalogue.json> --next-release 6.0.15 --written <written.tsv> > share/customtags/roadmap.json
+python3 -I bin/python/customtag_roadmap.py <catalogue.json> --written <written.tsv> > share/customtags/roadmap.json
 ```
 
-`--written` lists the tags already written for the next release (id, and tab separated the label, description,
-family, placement, JavaScript and third-party flags): only those count as coming in the next release, and a written tag
+`--written` lists the tags already written and still in development (id, and tab separated the label, description,
+family, placement, JavaScript and third-party flags): only those count as written, and a written tag
 the plan does not list is added. Once a tag is part of the kernel the site shows it as available, whatever the file
 says.
 

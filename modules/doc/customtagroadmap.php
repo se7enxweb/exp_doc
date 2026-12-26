@@ -13,7 +13,7 @@
 $Module = $Params['Module'];
 $ini = eZINI::instance( 'exp_doc.ini' );
 $limit = max( 1, (int)$ini->variable( 'CustomTagGallerySettings', 'RoadmapLimit' ) );
-$statuses = array( 'available', 'next', 'planned' );
+$statuses = array( 'available', 'written', 'planned' );
 $familyOf = function ( $value ) { $value = trim( (string)$value ); return preg_match( '/^[a-z][a-z0-9_]{0,63}$/', $value ) ? $value : ''; };
 $statusOf = function ( $value ) use ( $statuses ) { return in_array( (string)$value, $statuses, true ) ? (string)$value : ''; };
 
@@ -49,7 +49,6 @@ $tpl->setVariable( 'families', $families );
 $tpl->setVariable( 'family', $family );
 $tpl->setVariable( 'status', $status );
 $tpl->setVariable( 'generated', (string)$file['generated'] );
-$tpl->setVariable( 'next_release', isset( $file['next_release'] ) ? (string)$file['next_release'] : '' );
 $tpl->setVariable( 'offset', $offset );
 $tpl->setVariable( 'limit', $limit );
 $tpl->setVariable( 'page_uri', expDocCustomTags::uri( array( 'family' => $family, 'status' => $status ), 'RoadmapPath' ) );

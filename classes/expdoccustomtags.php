@@ -13,7 +13,7 @@
  * - each output rendered live from that example through the kernel's XHTML output handler, in the context web,
  *   email, print and feed, and the structured form the REST and GraphQL APIs give;
  * - the roadmap from share/customtags/roadmap.json (the planned tags, public fields only), its status worked out
- *   against the registry: available, planned for the next release, or planned.
+ *   against the registry: available, written (in development), or planned.
  *
  * @copyright Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
  * @license GNU General Public License v2.0 (or any later version)
@@ -448,7 +448,7 @@ class expDocCustomTags
                 unset( $available[$id] );
             }
             else
-                $status = !empty( $tag['next_release'] ) ? 'next' : 'planned';
+                $status = !empty( $tag['written'] ) ? 'written' : 'planned';
             $out[] = array( 'id' => $id, 'label' => (string)$tag['label'], 'purpose' => (string)$tag['purpose'],
                             'family' => (string)$tag['family'], 'family_label' => self::roadmapFamilyLabel( (string)$tag['family'] ),
                             'placement' => (string)$tag['placement'], 'status' => $status,
@@ -499,7 +499,7 @@ class expDocCustomTags
      */
     public static function roadmapCounts( array $tags )
     {
-        $counts = array( 'available' => 0, 'next' => 0, 'planned' => 0, 'total' => count( $tags ) );
+        $counts = array( 'available' => 0, 'written' => 0, 'planned' => 0, 'total' => count( $tags ) );
         foreach ( $tags as $tag )
             $counts[$tag['status']]++;
         return $counts;
