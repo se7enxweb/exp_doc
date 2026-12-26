@@ -60,8 +60,13 @@ The plan is kept in the library's planning catalogue. Regenerate the public file
 label, purpose, family, placement, next release, JavaScript, third-party service, schema.org type, industry kits):
 
 ```bash
-python3 -I bin/python/customtag_roadmap.py <catalogue.json> --next-release 6.0.15 > share/customtags/roadmap.json
+python3 -I bin/python/customtag_roadmap.py <catalogue.json> --next-release 6.0.15 --written <written.tsv> > share/customtags/roadmap.json
 ```
+
+`--written` lists the tags already written for the next release (id, and tab separated the label, description,
+family, placement, JavaScript and third-party flags): only those count as coming in the next release, and a written tag
+the plan does not list is added. Once a tag is part of the kernel the site shows it as available, whatever the file
+says.
 
 ## Styles
 

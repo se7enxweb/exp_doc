@@ -63,8 +63,13 @@ ID, Bezeichnung, Zweck, Familie, Platzierung, nächste Version, JavaScript, Drit
 Branchenpakete):
 
 ```bash
-python3 -I bin/python/customtag_roadmap.py <catalogue.json> --next-release 6.0.15 > share/customtags/roadmap.json
+python3 -I bin/python/customtag_roadmap.py <catalogue.json> --next-release 6.0.15 --written <written.tsv> > share/customtags/roadmap.json
 ```
+
+`--written` nennt die bereits für die nächste Version geschriebenen Tags (ID und, durch Tabulatoren getrennt,
+Bezeichnung, Beschreibung, Familie, Platzierung, JavaScript- und Drittanbieter-Merkmal): Nur diese zählen als
+„kommt mit der nächsten Version“, und ein geschriebenes Tag, das der Plan nicht kennt, wird ergänzt. Sobald ein Tag
+Teil des Kernels ist, zeigt die Site es als verfügbar, egal was die Datei sagt.
 
 ## Styles
 
