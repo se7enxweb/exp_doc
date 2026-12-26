@@ -320,4 +320,7 @@
   .exp-doc-lines-links {
     min-width: 0;
   }
+  .exp-doc-lines-table td > .a4-badge {
+    justify-self: start;
+  }
 }
