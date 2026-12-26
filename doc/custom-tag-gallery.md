@@ -54,6 +54,14 @@ The views are `doc/customtags` and `doc/customtagroadmap` (policy `doc/read`). R
 aliases; only the forms post to `/doc/...`, which the site's `/doc` redirect lets through because it redirects GET and
 HEAD requests only.
 
+A siteaccess with a `PathPrefix` looks every address up below its prefix, so the two addresses answer 404 until the
+gallery's path is excluded, in the `site.ini` override of the installation:
+
+```ini
+[SiteAccessSettings]
+PathPrefixExclude[]=custom-tags
+```
+
 ## Updating the roadmap
 
 The plan is kept in the library's planning catalogue. Regenerate the public file from it (public fields only: id,
