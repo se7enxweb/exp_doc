@@ -3,7 +3,7 @@
    their status, worked out against the kernel's custom tag registry. An available tag links to its gallery page.
    Variables: tags, count, counts, families, family, status, generated, offset, limit, page_uri, base_uri,
    gallery_uri, view_parameters. *}
-{ezcss_require( array( 'exp-doc-customtags.css' ) )}
+{ezcss_require( array( 'components.css', 'exp-doc-customtags.css' ) )}
 {def $doc_statuses = hash( 'available', 'Available'|i18n( 'design/exp_doc/customtags' ),
                            'written', 'Written, in development'|i18n( 'design/exp_doc/customtags' ),
                            'planned', 'Planned'|i18n( 'design/exp_doc/customtags' ) )}

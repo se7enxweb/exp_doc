@@ -4,7 +4,7 @@
    kernel's custom tag registry, so a new tag appears with the next update of the site.
    Variables: available, tags, rendered, count, total, families, family, family_label, search, offset, limit,
    page_uri, base_uri, roadmap_uri, view_parameters, assets. *}
-{ezcss_require( array( 'exp-doc-customtags.css' ) )}
+{ezcss_require( array( 'components.css', 'exp-doc-customtags.css' ) )}
 <article class="exp-doc-article exp-doc-tags">
     <header class="exp-doc-tags-head">
         <h1 class="exp-doc-title">{if $family_label}{$family_label|wash}{else}{'Custom tag gallery'|i18n( 'design/exp_doc/customtags' )}{/if}</h1>

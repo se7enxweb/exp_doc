@@ -2,7 +2,7 @@
    ezxml of its example (from its reference page, else built from its definition), the attributes, and the example
    rendered live in every output (web, e-mail, print, feed) with the HTML each gives, and the form the REST and GraphQL
    APIs give. Variables: tag (expDocCustomTags::detail()), family_uri, base_uri, roadmap_uri, assets. *}
-{ezcss_require( array( 'exp-doc-customtags.css' ) )}
+{ezcss_require( array( 'components.css', 'exp-doc-customtags.css' ) )}
 {def $doc_outputs = hash( 'web', 'Web'|i18n( 'design/exp_doc/customtags' ),
                           'email', 'E-mail'|i18n( 'design/exp_doc/customtags' ),
                           'print', 'Print'|i18n( 'design/exp_doc/customtags' ),
