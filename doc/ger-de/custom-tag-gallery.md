@@ -56,6 +56,14 @@ Die Views sind `doc/customtags` und `doc/customtagroadmap` (Richtlinie `doc/read
 URL-Aliasse; nur die Formulare senden an `/doc/...`, was die `/doc`-Weiterleitung der Site durchlässt, weil sie nur
 GET- und HEAD-Anfragen weiterleitet.
 
+Ein Siteaccess mit `PathPrefix` sucht jede Adresse unter seinem Präfix; die beiden Adressen antworten deshalb mit 404,
+bis der Pfad der Galerie im `site.ini`-Override der Installation ausgenommen ist:
+
+```ini
+[SiteAccessSettings]
+PathPrefixExclude[]=custom-tags
+```
+
 ## Die Roadmap aktualisieren
 
 Der Plan liegt im Planungskatalog der Bibliothek. Die öffentliche Datei daraus neu erzeugen (nur öffentliche Felder:

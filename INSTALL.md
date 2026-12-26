@@ -17,7 +17,7 @@
    ```
 
 2. **Deploy:** `./console exp:velocity deploy --allow-root-user`, or regenerate the autoloads and clear the caches.
-3. **Run the migrations:** `./console exp:migration:run --extension=exp_doc`. They create:
+3. **Run the migrations:** `./console exp:migration:migrate --path=extension/exp_doc/migrations --apply`. They create:
    - the class group Documentation and its classes;
    - the sections Doc, Media and Hidden;
    - the role Doc reader, for anonymous read access;
