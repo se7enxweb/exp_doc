@@ -8,6 +8,7 @@ order: 0
 Die Erweiterung der Dokumentationssite: ihre Klassen, der Import der statischen Dokumentation und die beiden Designs.
 
 - [Die Dokumentation über REST und GraphQL lesen](headless-access.md)
+- [Galerie und Roadmap der Custom Tags](custom-tag-gallery.md)
 
 ## Der Baum der Dokumentation
 

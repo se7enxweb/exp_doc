@@ -282,6 +282,33 @@ ManualImages[]
 ManualImages[]=technical-manual
 ManualImages[]=user-manual
 
+# The custom tag gallery and roadmap (the views doc/customtags and doc/customtagroadmap, classes/expdoccustomtags.php):
+# every library tag of the kernel's custom tag registry, rendered live, and the planned tags of
+# share/customtags/roadmap.json with their status
+[CustomTagGallerySettings]
+# The gallery's address: its URL alias (migrations/20261226090000_doc_custom_tag_gallery.yml), from the site's root
+Path=custom-tags
+# The roadmap's address: its URL alias (the same migration)
+RoadmapPath=custom-tags/roadmap
+# Tags per page of a family or a search (each rendered live), and of the full list
+Limit=24
+# Tags per page of the roadmap
+RoadmapLimit=100
+# The English label of each family of the registry (content.ini Family=); the order is the gallery's order. A family
+# not listed is shown by its name. The labels are translated in the context design/exp_doc/customtags.
+FamilyLabels[]
+FamilyLabels[layout]=Layout and text
+FamilyLabels[text]=Text
+FamilyLabels[media]=Media
+FamilyLabels[data]=Data and content
+FamilyLabels[content]=Content
+FamilyLabels[commerce]=Commerce and marketing
+FamilyLabels[marketing]=Marketing
+FamilyLabels[navigation]=Navigation
+FamilyLabels[social]=Social
+FamilyLabels[form]=Forms
+FamilyLabels[general]=General
+
 # The recent changes (the view doc/recent, classes/expdocrecent.php) and the front page's link to them
 [RecentSettings]
 # The view's address: its URL alias (migrations/20261104100800_doc_recent.yml), from the site's root

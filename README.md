@@ -25,6 +25,9 @@ designs.
   - **Modern** (`design/doc2026`, linked as `design/doc`).
 
   The header switches between them with one click.
+- **The custom tag gallery and roadmap** (`/custom-tags`, `/custom-tags/roadmap`): every tag of the kernel's custom
+  tag library rendered live from its registry, and the planned tags with their status. See
+  [doc/custom-tag-gallery.md](doc/custom-tag-gallery.md).
 
 Install: see [INSTALL.md](INSTALL.md). Credits for the original design and content: [CREDITS.md](CREDITS.md).
 

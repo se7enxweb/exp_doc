@@ -1,0 +1,12 @@
+---
+# description: The custom tag gallery (doc/customtags) at the address custom-tags and its roadmap (doc/customtagroadmap) at custom-tags/roadmap, for every reader (the policy doc/read the Doc reader role has)
+- type: url_alias
+  mode: ensure
+  path: custom-tags
+  destination: doc/customtags
+  redirect: false
+- type: url_alias
+  mode: ensure
+  path: custom-tags/roadmap
+  destination: doc/customtagroadmap
+  redirect: false

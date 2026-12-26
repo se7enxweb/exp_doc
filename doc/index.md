@@ -8,6 +8,7 @@ order: 0
 The documentation site extension: its classes, the import of the static documentation and the two designs.
 
 - [Reading the documentation through REST and GraphQL](headless-access.md)
+- [The custom tag gallery and roadmap](custom-tag-gallery.md)
 
 ## The documentation's tree
 

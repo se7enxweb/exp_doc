@@ -1,0 +1,168 @@
+/*
+ * The custom tag gallery and roadmap of the documentation site (doc/customtags, doc/customtagroadmap; templates
+ * doc/customtags.tpl, doc/customtag.tpl, doc/customtag_card.tpl, doc/customtagroadmap.tpl). Built on the shared
+ * components (a4-card, a4-btn, a4-tag, a4-table, a4-filterbar) and only the --a4-* tokens, so light and dark mode
+ * follow html[data-a4-theme] in both designs. The rendered tags get the library's own style sheets; their tokens are
+ * tied to the site's here, so a tag follows the site's color mode, not only the system's.
+ *
+ * Copyright (C) 1998 - 2026 Exponential Foundation and 7x; GNU General Public License v2.0 (or any later version)
+ */
+.exp-doc-tags-head {
+    display: grid;
+    gap: var(--a4-space-2);
+    margin-bottom: var(--a4-space-4);
+}
+.exp-doc-tags-head .exp-doc-title {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--a4-space-2);
+    margin: 0;
+}
+.exp-doc-tags-lead {
+    margin: 0;
+    max-width: 70ch;
+    color: var(--a4-muted);
+}
+.exp-doc-tags-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--a4-space-2);
+    margin: 0;
+}
+.exp-doc-tags-id {
+    font-size: var(--a4-text-s);
+    font-weight: normal;
+    color: var(--a4-muted);
+    overflow-wrap: anywhere;
+}
+.exp-doc-tags-family-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--a4-space-2);
+    margin-bottom: var(--a4-space-3);
+}
+.exp-doc-tags-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: var(--a4-space-2);
+}
+.exp-doc-tags-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+    gap: var(--a4-space-3);
+    margin: var(--a4-space-4) 0;
+}
+.exp-doc-tags-list--rendered {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 28rem), 1fr));
+}
+.exp-doc-tags-card {
+    display: grid;
+    align-content: start;
+    gap: var(--a4-space-2);
+    min-width: 0;
+}
+.exp-doc-tags-card-title {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--a4-space-2);
+    margin: 0;
+    font-size: var(--a4-text-l);
+}
+.exp-doc-tags-description {
+    margin: 0;
+}
+.exp-doc-tags-facts {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--a4-space-1);
+    margin: 0;
+}
+/* the live example: the library's tokens follow the site's */
+.exp-doc-tags-preview {
+    --exp-tag-text: var(--a4-ink);
+    --exp-tag-surface: var(--a4-soft);
+    --exp-tag-border: var(--a4-line);
+    --exp-tag-accent: var(--a4-accent-text);
+    --exp-tag-neutral: var(--a4-muted);
+    --exp-tag-info: var(--a4-info);
+    --exp-tag-success: var(--a4-ok);
+    --exp-tag-warning: var(--a4-warn);
+    --exp-tag-danger: var(--a4-bad);
+    min-width: 0;
+    padding: var(--a4-space-3);
+    border: 1px dashed var(--a4-line-strong);
+    border-radius: var(--a4-radius-s);
+    background: var(--a4-surface);
+    color: var(--a4-ink);
+    overflow-x: auto;
+}
+.exp-doc-tags-source > summary {
+    cursor: pointer;
+    color: var(--a4-accent-text);
+}
+.exp-doc-tags-code {
+    margin: var(--a4-space-2) 0 0;
+    padding: var(--a4-space-3);
+    border-radius: var(--a4-radius-s);
+    background: var(--a4-code-bg);
+    color: var(--a4-code-ink);
+    font-family: var(--a4-mono);
+    font-size: var(--a4-text-s);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+.exp-doc-tags-section {
+    margin: var(--a4-space-5) 0;
+}
+.exp-doc-tags-table-wrap {
+    overflow-x: auto;
+}
+.exp-doc-tags-facts-table {
+    max-width: 60rem;
+}
+.exp-doc-tags-facts-table th {
+    width: 12rem;
+    text-align: start;
+}
+.exp-doc-tags-output {
+    display: grid;
+    gap: var(--a4-space-2);
+    margin-top: var(--a4-space-3);
+    min-width: 0;
+}
+.exp-doc-tags-output-title {
+    margin: 0;
+    font-size: var(--a4-text-m);
+}
+.exp-doc-tags-counts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--a4-space-3);
+    margin-bottom: var(--a4-space-4);
+}
+.exp-doc-tags-counts strong {
+    font-size: var(--a4-text-xl);
+}
+.exp-doc-tags-status--available {
+    background-color: var(--a4-ok-bg);
+    color: var(--a4-ok);
+}
+.exp-doc-tags-status--next {
+    background-color: var(--a4-info-bg);
+    color: var(--a4-info);
+}
+.exp-doc-tags-empty {
+    margin: var(--a4-space-4) 0;
+}
+.exp-doc-tags-count {
+    font-weight: var(--a4-weight-bold);
+}
+/* the current family: the article's link color must not win over the primary button's text color */
+.exp-doc-tags-family-list .a4-btn-primary,
+.exp-doc-tags-family-list .a4-btn-primary:hover {
+    color: var(--a4-on-accent);
+}
