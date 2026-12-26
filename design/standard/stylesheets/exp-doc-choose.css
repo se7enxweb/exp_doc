@@ -239,6 +239,7 @@
   display: grid;
   gap: var(--a4-space-2);
   min-width: 0;
+  container-type: inline-size;
 }
 .exp-doc-lines-name {
   margin: 0;
@@ -255,6 +256,9 @@
 .exp-doc-lines-table td,
 .exp-doc-lines-table th[scope="row"] {
   vertical-align: top;
+}
+.exp-doc-lines-table th.exp-doc-lines-generation {
+  background-color: transparent;
 }
 .exp-doc-lines-generation {
   color: var(--a4-ink);
@@ -275,4 +279,45 @@
 }
 .exp-doc-lines-links a {
   color: var(--a4-accent-text);
+}
+
+/* a narrow box (a phone, or the owner's 200% zoom with the side menu open): every line becomes a card of label and
+   value pairs, the labels from each cell's data-label, so nothing hides behind the table's scroll */
+@container (max-width: 52rem) {
+  .exp-doc-lines-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .exp-doc-lines-table,
+  .exp-doc-lines-table tbody,
+  .exp-doc-lines-table tr,
+  .exp-doc-lines-table th[scope="row"],
+  .exp-doc-lines-table td {
+    display: block;
+  }
+  .exp-doc-lines-table tr {
+    border-bottom: 1px solid var(--a4-line);
+  }
+  .exp-doc-lines-table tr:last-child {
+    border-bottom: 0;
+  }
+  .exp-doc-lines-table td {
+    display: grid;
+    grid-template-columns: minmax(0, 10rem) minmax(0, 1fr);
+    gap: var(--a4-space-2);
+    border-bottom: 0;
+  }
+  .exp-doc-lines-table td::before {
+    content: attr(data-label);
+    color: var(--a4-muted);
+    font-size: var(--a4-text-xs);
+    font-weight: var(--a4-weight-heading);
+  }
+  .exp-doc-lines-links {
+    min-width: 0;
+  }
 }
