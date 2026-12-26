@@ -885,6 +885,474 @@
         <translation>Which one should I choose?</translation>
     </message>
     <message>
+        <source>Release lines and documentation</source>
+        <translation>Release lines and documentation</translation>
+    </message>
+    <message>
+        <source>Every stable release line from v2 to v6 with its newest release, the PHP versions it supports and the documentation of that line: the manuals, the API and the reference pages.</source>
+        <translation>Every stable release line from v2 to v6 with its newest release, the PHP versions it supports and the documentation of that line: the manuals, the API and the reference pages.</translation>
+    </message>
+    <message>
+        <source>Versions as of %date.</source>
+        <translation>Versions as of %date.</translation>
+    </message>
+    <message>
+        <source>Release lines of %product</source>
+        <translation>Release lines of %product</translation>
+    </message>
+    <message>
+        <source>Generation</source>
+        <translation>Generation</translation>
+    </message>
+    <message>
+        <source>Release line</source>
+        <translation>Release line</translation>
+    </message>
+    <message>
+        <source>Newest release</source>
+        <translation>Newest release</translation>
+    </message>
+    <message>
+        <source>Framework</source>
+        <translation>Framework</translation>
+    </message>
+    <message>
+        <source>Manuals, API and reference</source>
+        <translation>Manuals, API and reference</translation>
+    </message>
+    <message>
+        <source>Current</source>
+        <translation>Current</translation>
+    </message>
+    <message>
+        <source>Maintained</source>
+        <translation>Maintained</translation>
+    </message>
+    <message>
+        <source>8.0 to 8.6 (7.4 usable without support); newest release 6.0.14</source>
+        <translation>8.0 to 8.6 (7.4 usable without support); newest release 6.0.14</translation>
+    </message>
+    <message>
+        <source>The Symfony based family of Exponential: Legacy, Nexus and DXP, the free continuation of eZ Platform and Ibexa Open Source, with a release line for every platform generation from v2 to v6</source>
+        <translation>The Symfony based family of Exponential: Legacy, Nexus and DXP, the free continuation of eZ Platform and Ibexa Open Source, with a release line for every platform generation from v2 to v6</translation>
+    </message>
+    <message>
+        <source>Symfony 3.4, 5.4, 7.4 LTS or 8 by generation (7x Synergy); the Exponential 6 kernel in Legacy and Nexus through the legacy bridge</source>
+        <translation>Symfony 3.4, 5.4, 7.4 LTS or 8 by generation (7x Synergy); the Exponential 6 kernel in Legacy and Nexus through the legacy bridge</translation>
+    </message>
+    <message>
+        <source>The platform's Symfony administration; Legacy and Nexus add the Exponential administration</source>
+        <translation>The platform's Symfony administration; Legacy and Nexus add the Exponential administration</translation>
+    </message>
+    <message>
+        <source>By distribution: Exponential Platform Layouts in Nexus and in Legacy 4.6, 5.0 and 6.0; the Multi-Kernel Bridge for other applications next to the platform</source>
+        <translation>By distribution: Exponential Platform Layouts in Nexus and in Legacy 4.6, 5.0 and 6.0; the Multi-Kernel Bridge for other applications next to the platform</translation>
+    </message>
+    <message>
+        <source>By distribution and line, 7.3 to 8.7 (see each one)</source>
+        <translation>By distribution and line, 7.3 to 8.7 (see each one)</translation>
+    </message>
+    <message>
+        <source>Five lines, one per platform generation: 2.5 (Symfony 3.4), 3.3 and 4.6 (Symfony 5.4), 5.0 (Symfony 7.4 LTS) and 6.0 (Symfony 8), each with the Exponential 6 kernel through the legacy bridge</source>
+        <translation>Five lines, one per platform generation: 2.5 (Symfony 3.4), 3.3 and 4.6 (Symfony 5.4), 5.0 (Symfony 7.4 LTS) and 6.0 (Symfony 8), each with the Exponential 6 kernel through the legacy bridge</translation>
+    </message>
+    <message>
+        <source>The Exponential 6 kernel next to the Symfony platform; Exponential Platform Layouts on the 4.6, 5.0 and 6.0 lines</source>
+        <translation>The Exponential 6 kernel next to the Symfony platform; Exponential Platform Layouts on the 4.6, 5.0 and 6.0 lines</translation>
+    </message>
+    <message>
+        <source>By line: 7.1.3 or later on 2.5, 8.0 or later on 3.3, 7.4 to 8.6 on 4.6, 8.3 or later on 5.0, 8.4 or later on 6.0</source>
+        <translation>By line: 7.1.3 or later on 2.5, 8.0 or later on 3.3, 7.4 to 8.6 on 4.6, 8.3 or later on 5.0, 8.4 or later on 6.0</translation>
+    </message>
+    <message>
+        <source>A finished website project: the Symfony platform with the media site, its designs and demo content, and Exponential 6 next to it on every line</source>
+        <translation>A finished website project: the Symfony platform with the media site, its designs and demo content, and Exponential 6 next to it on every line</translation>
+    </message>
+    <message>
+        <source>Five lines: 1.0.0.x (Symfony 3.4), 1.1.0.x and 1.2.0.x (Symfony 5.4), 1.3.0.x (Symfony 7.4 LTS) and Nexus 6 (Symfony 8); the Exponential 6 kernel through the legacy bridge on every line</source>
+        <translation>Five lines: 1.0.0.x (Symfony 3.4), 1.1.0.x and 1.2.0.x (Symfony 5.4), 1.3.0.x (Symfony 7.4 LTS) and Nexus 6 (Symfony 8); the Exponential 6 kernel through the legacy bridge on every line</translation>
+    </message>
+    <message>
+        <source>The platform's Symfony administration, the Exponential administration and the Exponential Platform Layouts page builder</source>
+        <translation>The platform's Symfony administration, the Exponential administration and the Exponential Platform Layouts page builder</translation>
+    </message>
+    <message>
+        <source>Exponential Platform Layouts, Tags, the site API and the media site's demo content on SQLite, MariaDB, MySQL or PostgreSQL</source>
+        <translation>Exponential Platform Layouts, Tags, the site API and the media site's demo content on SQLite, MariaDB, MySQL or PostgreSQL</translation>
+    </message>
+    <message>
+        <source>By line, 8.0 or later; 8.4 or later on 1.3.0.x and Nexus 6</source>
+        <translation>By line, 8.0 or later; 8.4 or later on 1.3.0.x and Nexus 6</translation>
+    </message>
+    <message>
+        <source>Symfony and Exponential 6; always install with a version</source>
+        <translation>Symfony and Exponential 6; always install with a version</translation>
+    </message>
+    <message>
+        <source>A Symfony-only digital experience platform, the free continuation of eZ Platform and Ibexa Open Source, on 7x packages from 2.5 to DXP v3.0</source>
+        <translation>A Symfony-only digital experience platform, the free continuation of eZ Platform and Ibexa Open Source, on 7x packages from 2.5 to DXP v3.0</translation>
+    </message>
+    <message>
+        <source>DXP v3.0 (Platform 6, Symfony 8), DXP 5.x (Platform v5, Symfony 7.4 LTS), 4.6, 3.3 and 2.5; the Exponential 6 kernel only on the Legacy Bridge lines</source>
+        <translation>DXP v3.0 (Platform 6, Symfony 8), DXP 5.x (Platform v5, Symfony 7.4 LTS), 4.6, 3.3 and 2.5; the Exponential 6 kernel only on the Legacy Bridge lines</translation>
+    </message>
+    <message>
+        <source>The platform's admin UI</source>
+        <translation>The platform's admin UI</translation>
+    </message>
+    <message>
+        <source>8.4 to 8.7 on DXP v3.0, 8.3 to 8.7 on 5.x, 7.4 to 8.7 on 4.6</source>
+        <translation>8.4 to 8.7 on DXP v3.0, 8.3 to 8.7 on 5.x, 7.4 to 8.7 on 4.6</translation>
+    </message>
+    <message>
+        <source>7.4 to 8.6; newest release 2.4.0.11</source>
+        <translation>7.4 to 8.6; newest release 2.4.0.11</translation>
+    </message>
+    <message>
+        <source>Exponential 6.0 is the release line; the manuals of the earlier lines stay online next to it. se7enxweb/exponential on Packagist.</source>
+        <translation>Exponential 6.0 is the release line; the manuals of the earlier lines stay online next to it. se7enxweb/exponential on Packagist.</translation>
+    </message>
+    <message>
+        <source>6.0.14 (6.0.15 in development)</source>
+        <translation>6.0.14 (6.0.15 in development)</translation>
+    </message>
+    <message>
+        <source>8.0 to 8.6 (7.4 usable without support)</source>
+        <translation>8.0 to 8.6 (7.4 usable without support)</translation>
+    </message>
+    <message>
+        <source>none, plain PHP</source>
+        <translation>none, plain PHP</translation>
+    </message>
+    <message>
+        <source>Technical manual 6.x</source>
+        <translation>Technical manual 6.x</translation>
+    </message>
+    <message>
+        <source>Reference 6.x</source>
+        <translation>Reference 6.x</translation>
+    </message>
+    <message>
+        <source>User manual 6.x</source>
+        <translation>User manual 6.x</translation>
+    </message>
+    <message>
+        <source>Headless and REST API</source>
+        <translation>Headless and REST API</translation>
+    </message>
+    <message>
+        <source>Installing 6.0</source>
+        <translation>Installing 6.0</translation>
+    </message>
+    <message>
+        <source>Updating 6.0</source>
+        <translation>Updating 6.0</translation>
+    </message>
+    <message>
+        <source>upgrades to 6.0</source>
+        <translation>upgrades to 6.0</translation>
+    </message>
+    <message>
+        <source>see the 5.x manual</source>
+        <translation>see the 5.x manual</translation>
+    </message>
+    <message>
+        <source>Technical manual 5.x</source>
+        <translation>Technical manual 5.x</translation>
+    </message>
+    <message>
+        <source>Reference 5.x</source>
+        <translation>Reference 5.x</translation>
+    </message>
+    <message>
+        <source>User manual 5.x</source>
+        <translation>User manual 5.x</translation>
+    </message>
+    <message>
+        <source>Upgrading</source>
+        <translation>Upgrading</translation>
+    </message>
+    <message>
+        <source>4.x (4.3 to 4.7)</source>
+        <translation>4.x (4.3 to 4.7)</translation>
+    </message>
+    <message>
+        <source>see the 4.x manual</source>
+        <translation>see the 4.x manual</translation>
+    </message>
+    <message>
+        <source>Technical manual 4.x</source>
+        <translation>Technical manual 4.x</translation>
+    </message>
+    <message>
+        <source>Reference 4.x</source>
+        <translation>Reference 4.x</translation>
+    </message>
+    <message>
+        <source>User manual 4.x</source>
+        <translation>User manual 4.x</translation>
+    </message>
+    <message>
+        <source>3.x (3.6 to 3.10)</source>
+        <translation>3.x (3.6 to 3.10)</translation>
+    </message>
+    <message>
+        <source>see the 3.x manual</source>
+        <translation>see the 3.x manual</translation>
+    </message>
+    <message>
+        <source>Technical manual 3.10</source>
+        <translation>Technical manual 3.10</translation>
+    </message>
+    <message>
+        <source>Reference 3.10</source>
+        <translation>Reference 3.10</translation>
+    </message>
+    <message>
+        <source>User manual 3.10</source>
+        <translation>User manual 3.10</translation>
+    </message>
+    <message>
+        <source>One line per platform generation, each with its own branch and tags; the Exponential 6 kernel runs inside every line through the legacy bridge. se7enxweb/exponential-platform-legacy on Packagist.</source>
+        <translation>One line per platform generation, each with its own branch and tags; the Exponential 6 kernel runs inside every line through the legacy bridge. se7enxweb/exponential-platform-legacy on Packagist.</translation>
+    </message>
+    <message>
+        <source>6.0 (branch 6.x)</source>
+        <translation>6.0 (branch 6.x)</translation>
+    </message>
+    <message>
+        <source>8.4 or later, tested 8.4 to 8.6</source>
+        <translation>8.4 or later, tested 8.4 to 8.6</translation>
+    </message>
+    <message>
+        <source>Platform Legacy 6</source>
+        <translation>Platform Legacy 6</translation>
+    </message>
+    <message>
+        <source>DXP v3.0 with Legacy Bridge</source>
+        <translation>DXP v3.0 with Legacy Bridge</translation>
+    </message>
+    <message>
+        <source>Legacy bridge</source>
+        <translation>Legacy bridge</translation>
+    </message>
+    <message>
+        <source>Exponential 6 reference</source>
+        <translation>Exponential 6 reference</translation>
+    </message>
+    <message>
+        <source>5.0 (branch 5.x)</source>
+        <translation>5.0 (branch 5.x)</translation>
+    </message>
+    <message>
+        <source>8.3 or later, tested 8.3 to 8.6</source>
+        <translation>8.3 or later, tested 8.3 to 8.6</translation>
+    </message>
+    <message>
+        <source>REST API</source>
+        <translation>REST API</translation>
+    </message>
+    <message>
+        <source>4.6 (branch 4.6.x)</source>
+        <translation>4.6 (branch 4.6.x)</translation>
+    </message>
+    <message>
+        <source>7.4 to 8.6, supported from 8.0</source>
+        <translation>7.4 to 8.6, supported from 8.0</translation>
+    </message>
+    <message>
+        <source>3.3 (branch 3.x)</source>
+        <translation>3.3 (branch 3.x)</translation>
+    </message>
+    <message>
+        <source>8.0 or later, tested 8.0 to 8.5</source>
+        <translation>8.0 or later, tested 8.0 to 8.5</translation>
+    </message>
+    <message>
+        <source>eZ Platform developer documentation</source>
+        <translation>eZ Platform developer documentation</translation>
+    </message>
+    <message>
+        <source>2.5 (branch master)</source>
+        <translation>2.5 (branch master)</translation>
+    </message>
+    <message>
+        <source>7.1.3 or later and 8.x, tested 8.1 to 8.6</source>
+        <translation>7.1.3 or later and 8.x, tested 8.1 to 8.6</translation>
+    </message>
+    <message>
+        <source>Exponential 5.x developer documentation</source>
+        <translation>Exponential 5.x developer documentation</translation>
+    </message>
+    <message>
+        <source>One line per platform generation; install with a version (for example se7enxweb/exponential-platform-nexus:1.3.0.16). The default branch master carries the v2.5.0.x tags of the 2.5 generation (newest v2.5.0.14).</source>
+        <translation>One line per platform generation; install with a version (for example se7enxweb/exponential-platform-nexus:1.3.0.16). The default branch master carries the v2.5.0.x tags of the 2.5 generation (newest v2.5.0.14).</translation>
+    </message>
+    <message>
+        <source>Every Nexus line</source>
+        <translation>Every Nexus line</translation>
+    </message>
+    <message>
+        <source>DXP v3.0: start here</source>
+        <translation>DXP v3.0: start here</translation>
+    </message>
+    <message>
+        <source>Nexus with both kernels</source>
+        <translation>Nexus with both kernels</translation>
+    </message>
+    <message>
+        <source>Nexus starter</source>
+        <translation>Nexus starter</translation>
+    </message>
+    <message>
+        <source>8.2 or later, tested 8.2 to 8.6</source>
+        <translation>8.2 or later, tested 8.2 to 8.6</translation>
+    </message>
+    <message>
+        <source>8.0 or later, tested 8.0 to 8.6</source>
+        <translation>8.0 or later, tested 8.0 to 8.6</translation>
+    </message>
+    <message>
+        <source>8.0 or later, tested 8.1 to 8.6</source>
+        <translation>8.0 or later, tested 8.1 to 8.6</translation>
+    </message>
+    <message>
+        <source>The metapackage se7enxweb/exponential-platform-dxp and its project skeletons, Symfony only; the Legacy Bridge lines (v1.2.0.0, v1.4.0.0, v1.5.0.0) are the base of Exponential Platform Legacy.</source>
+        <translation>The metapackage se7enxweb/exponential-platform-dxp and its project skeletons, Symfony only; the Legacy Bridge lines (v1.2.0.0, v1.4.0.0, v1.5.0.0) are the base of Exponential Platform Legacy.</translation>
+    </message>
+    <message>
+        <source>DXP v3.0 (Platform 6, branch 6.0)</source>
+        <translation>DXP v3.0 (Platform 6, branch 6.0)</translation>
+    </message>
+    <message>
+        <source>v6.0.0.2, skeleton v3.0.0.1</source>
+        <translation>v6.0.0.2, skeleton v3.0.0.1</translation>
+    </message>
+    <message>
+        <source>8.4 to 8.7, tested to 8.6</source>
+        <translation>8.4 to 8.7, tested to 8.6</translation>
+    </message>
+    <message>
+        <source>Release notes DXP v3.0</source>
+        <translation>Release notes DXP v3.0</translation>
+    </message>
+    <message>
+        <source>DXP 5.x (Platform v5, branch 5.x)</source>
+        <translation>DXP 5.x (Platform v5, branch 5.x)</translation>
+    </message>
+    <message>
+        <source>v0.0.0.8, skeleton v2.0.0.10</source>
+        <translation>v0.0.0.8, skeleton v2.0.0.10</translation>
+    </message>
+    <message>
+        <source>8.3 to 8.7</source>
+        <translation>8.3 to 8.7</translation>
+    </message>
+    <message>
+        <source>The DXP skeleton</source>
+        <translation>The DXP skeleton</translation>
+    </message>
+    <message>
+        <source>4.6 (branch 4.6)</source>
+        <translation>4.6 (branch 4.6)</translation>
+    </message>
+    <message>
+        <source>v4.6.33.1, v4x skeleton v1.0.0.7</source>
+        <translation>v4.6.33.1, v4x skeleton v1.0.0.7</translation>
+    </message>
+    <message>
+        <source>7.4 to 8.7, tested 7.4 to 8.6</source>
+        <translation>7.4 to 8.7, tested 7.4 to 8.6</translation>
+    </message>
+    <message>
+        <source>The v4x skeleton</source>
+        <translation>The v4x skeleton</translation>
+    </message>
+    <message>
+        <source>3.3 (branch 3.3)</source>
+        <translation>3.3 (branch 3.3)</translation>
+    </message>
+    <message>
+        <source>7.3 to 8.5</source>
+        <translation>7.3 to 8.5</translation>
+    </message>
+    <message>
+        <source>Technical documentation</source>
+        <translation>Technical documentation</translation>
+    </message>
+    <message>
+        <source>3.2 (Exponential Platform, branch 3.2)</source>
+        <translation>3.2 (Exponential Platform, branch 3.2)</translation>
+    </message>
+    <message>
+        <source>7.4 or 8.x</source>
+        <translation>7.4 or 8.x</translation>
+    </message>
+    <message>
+        <source>2.5 (branch 2.5)</source>
+        <translation>2.5 (branch 2.5)</translation>
+    </message>
+    <message>
+        <source>7.4 to 8.5</source>
+        <translation>7.4 to 8.5</translation>
+    </message>
+    <message>
+        <source>A code base of its own with its own website, basic.exponential.earth. se7enxweb/exponentialbasic on Packagist.</source>
+        <translation>A code base of its own with its own website, basic.exponential.earth. se7enxweb/exponentialbasic on Packagist.</translation>
+    </message>
+    <message>
+        <source>7.4 to 8.6 (composer.json 7.4 or later)</source>
+        <translation>7.4 to 8.6 (composer.json 7.4 or later)</translation>
+    </message>
+    <message>
+        <source>Website and documentation</source>
+        <translation>Website and documentation</translation>
+    </message>
+    <message>
+        <source>README and installation</source>
+        <translation>README and installation</translation>
+    </message>
+    <message>
+        <source>The Nexus site as a repository of its own, with the Composer vendor directory, both kernels and the SQLite demo database already included. Branch 1.x (releases 1.0.0.x) follows Nexus 1.3.0.x; branch 2.x (newest 2.0.0.1) follows Nexus 6 on DXP v3.0 and Symfony 8.</source>
+        <translation>The Nexus site as a repository of its own, with the Composer vendor directory, both kernels and the SQLite demo database already included. Branch 1.x (releases 1.0.0.x) follows Nexus 1.3.0.x; branch 2.x (newest 2.0.0.1) follows Nexus 6 on DXP v3.0 and Symfony 8.</translation>
+    </message>
+    <message>
+        <source>Exponential Platform Nexus 1.3.0.x (Platform v5) with the Exponential 6 kernel through Legacy Bridge 5; the 2.x branch starts Nexus 6</source>
+        <translation>Exponential Platform Nexus 1.3.0.x (Platform v5) with the Exponential 6 kernel through Legacy Bridge 5; the 2.x branch starts Nexus 6</translation>
+    </message>
+    <message>
+        <source>A finished Symfony website with Exponential Platform Layouts and demo content, to try or to build on</source>
+        <translation>A finished Symfony website with Exponential Platform Layouts and demo content, to try or to build on</translation>
+    </message>
+    <message>
+        <source>Symfony 7.4 LTS with Exponential Platform Layouts, Tags, the site API and the Exponential 6 kernel; SQLite by default (var/data_dev.db included), MySQL, MariaDB or PostgreSQL by DATABASE_URL; Composer vendor directory included</source>
+        <translation>Symfony 7.4 LTS with Exponential Platform Layouts, Tags, the site API and the Exponential 6 kernel; SQLite by default (var/data_dev.db included), MySQL, MariaDB or PostgreSQL by DATABASE_URL; Composer vendor directory included</translation>
+    </message>
+    <message>
+        <source>Exponential Platform DXP v5 as a ready-to-run repository: the skeleton with the Composer vendor directory and the SQLite database var/data_dev.db included. The 2.x line (newest 2.0.0.1) is the same for DXP v3.0 on Symfony 8 and PHP 8.4 to 8.7.</source>
+        <translation>Exponential Platform DXP v5 as a ready-to-run repository: the skeleton with the Composer vendor directory and the SQLite database var/data_dev.db included. The 2.x line (newest 2.0.0.1) is the same for DXP v3.0 on Symfony 8 and PHP 8.4 to 8.7.</translation>
+    </message>
+    <message>
+        <source>Symfony 7.4 LTS with the legacy bridge and Exponential Platform Layouts; SQLite by default, MySQL, MariaDB or PostgreSQL by DATABASE_URL; Composer vendor directory included</source>
+        <translation>Symfony 7.4 LTS with the legacy bridge and Exponential Platform Layouts; SQLite by default, MySQL, MariaDB or PostgreSQL by DATABASE_URL; Composer vendor directory included</translation>
+    </message>
+    <message>
+        <source>8.0 to 8.6 (composer.json from 7.1.3)</source>
+        <translation>8.0 to 8.6 (composer.json from 7.1.3)</translation>
+    </message>
+    <message>
+        <source>The CJW distribution of Exponential Platform Nexus: Platform Legacy with the Netgen media site, Exponential Platform Layouts and Tags on the eZ Platform 2.5 kernel APIs, with the CJW JAC example site and the Composer vendor files included.</source>
+        <translation>The CJW distribution of Exponential Platform Nexus: Platform Legacy with the Netgen media site, Exponential Platform Layouts and Tags on the eZ Platform 2.5 kernel APIs, with the CJW JAC example site and the Composer vendor files included.</translation>
+    </message>
+    <message>
+        <source>Netgen media site, Exponential Platform Layouts, Tags, the Netgen site API, GraphQL, the HTTP cache, Solr search, RichText and XmlText fields; a ready-to-run starter tuned for SQLite</source>
+        <translation>Netgen media site, Exponential Platform Layouts, Tags, the Netgen site API, GraphQL, the HTTP cache, Solr search, RichText and XmlText fields; a ready-to-run starter tuned for SQLite</translation>
+    </message>
+    <message>
+        <source>You want a finished Symfony website with Exponential Platform Layouts and demo content</source>
+        <translation>You want a finished Symfony website with Exponential Platform Layouts and demo content</translation>
+    </message>
+    <message>
         <source>Starter distributions</source>
         <translation>Starter distributions</translation>
     </message>

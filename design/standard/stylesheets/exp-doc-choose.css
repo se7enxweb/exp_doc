@@ -221,3 +221,58 @@
 .exp-doc-choose-pick .exp-doc-choose-pick-starter a {
   font-weight: var(--a4-weight-strong);
 }
+
+/* "Release lines and documentation" (exp_doc/release_lines.tpl): one components.css .a4-table per product, every line
+   from v2 to v6 with its newest release, PHP, framework, status and its documentation links; the table scrolls inside
+   its .a4-table-wrap on a narrow screen instead of widening the page */
+.exp-doc-lines {
+  display: grid;
+  gap: var(--a4-space-3);
+}
+.exp-doc-lines-lead,
+.exp-doc-lines-text {
+  margin: 0;
+  color: var(--a4-muted);
+  font-size: var(--a4-text-s);
+}
+.exp-doc-lines-product {
+  display: grid;
+  gap: var(--a4-space-2);
+  min-width: 0;
+}
+.exp-doc-lines-name {
+  margin: 0;
+  color: var(--a4-ink);
+  font-size: var(--a4-text-m);
+  font-weight: var(--a4-weight-heading);
+}
+.exp-doc-lines-name a {
+  color: var(--a4-accent-text);
+}
+.exp-doc-lines-table {
+  font-size: var(--a4-text-s);
+}
+.exp-doc-lines-table td,
+.exp-doc-lines-table th[scope="row"] {
+  vertical-align: top;
+}
+.exp-doc-lines-generation {
+  color: var(--a4-ink);
+  font-weight: var(--a4-weight-heading);
+  white-space: nowrap;
+}
+.exp-doc-lines-version {
+  font-family: var(--a4-mono);
+  font-size: var(--a4-text-xs);
+  overflow-wrap: anywhere;
+}
+.exp-doc-lines-links {
+  display: grid;
+  gap: var(--a4-space-1);
+  min-width: 12rem;
+  margin: 0;
+  padding: 0;
+}
+.exp-doc-lines-links a {
+  color: var(--a4-accent-text);
+}
