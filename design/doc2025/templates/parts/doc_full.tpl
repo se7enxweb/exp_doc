@@ -76,6 +76,7 @@
         {include uri='design:exp_doc/product_cards.tpl' sections=$doc_landing.related list_class='a4-grid is-wide' badge_class='a4-badge is-ok'}
     </section>
     {/if}
+    {include uri='design:exp_doc/release_lines.tpl' lines_of=$doc_landing.key}
     <section class="a4-card exp-doc-product-family-box" aria-labelledby="exp-doc-product-family-title">
         <h2 id="exp-doc-product-family-title" class="a4-h2">{'The Exponential family'|i18n( 'design/exp_doc' )}</h2>
         {include uri='design:exp_doc/product_family.tpl' family=$doc_landing.family heading_id='exp-doc-product-family-title'}
@@ -118,8 +119,8 @@
 {else}
 {$doc_body}
 {/if}
-{if eq( $doc_page_display, 'products' )}<div class="a4-page a4-help-frame exp-doc-product exp-doc-page-products">{include uri='design:exp_doc/landing_products.tpl' heading=false() list_class='a4-grid is-wide' badge_class='a4-badge is-ok' starters=true()}{include uri='design:exp_doc/landing_starters.tpl'}{include uri='design:exp_doc/landing_partners.tpl'}</div>
-{elseif eq( $doc_page_display, 'choose' )}{include uri='design:exp_doc/landing_choose.tpl' framed=true() frame_class='a4-page' heading=false()}<div class="a4-page a4-help-frame exp-doc-product exp-doc-page-starters">{include uri='design:exp_doc/landing_starters.tpl' needs=true()}</div><div class="a4-page a4-help-frame exp-doc-product exp-doc-page-partners">{include uri='design:exp_doc/landing_partners.tpl' needs=true()}</div>{/if}
+{if eq( $doc_page_display, 'products' )}<div class="a4-page a4-help-frame exp-doc-product exp-doc-page-products">{include uri='design:exp_doc/landing_products.tpl' heading=false() list_class='a4-grid is-wide' badge_class='a4-badge is-ok' starters=true()}{include uri='design:exp_doc/release_lines.tpl'}{include uri='design:exp_doc/landing_starters.tpl'}{include uri='design:exp_doc/landing_partners.tpl'}</div>
+{elseif eq( $doc_page_display, 'choose' )}{include uri='design:exp_doc/landing_choose.tpl' framed=true() frame_class='a4-page' heading=false()}{include uri='design:exp_doc/release_lines.tpl' framed=true() frame_class='a4-page'}<div class="a4-page a4-help-frame exp-doc-product exp-doc-page-starters">{include uri='design:exp_doc/landing_starters.tpl' needs=true()}</div><div class="a4-page a4-help-frame exp-doc-product exp-doc-page-partners">{include uri='design:exp_doc/landing_partners.tpl' needs=true()}</div>{/if}
 {* the Contributors folder lists every contributor below its own text (a listed exception) *}
 {if eq( $node.object.remote_id, ezini( 'RecentSettings', 'ContributorFolderRemoteID', 'exp_doc.ini' ) )}{include uri='design:parts/doc_contributor_list.tpl'}{/if}
 

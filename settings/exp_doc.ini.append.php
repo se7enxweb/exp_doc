@@ -466,7 +466,7 @@ Recommended=exponential
 Needs[]
 Needs[]=exponential;You want the most complete CMS with the best editor experience: many sites and languages, a shop, workflows, Exponential Layouts and a built-in help center
 Needs[]=platform/legacy;You build on Symfony and need the Exponential 6 kernel and its administration inside
-Needs[]=platform/nexus;You want a finished Symfony website with Exponential Layouts and demo content
+Needs[]=platform/nexus;You want a finished Symfony website with Exponential Platform Layouts and demo content
 Needs[]=platform/dxp;You want a Symfony-only stack, without the Exponential 6 kernel
 Needs[]=basic;You want a very small site for learning or personal use
 # The page of every choice (below the site's root; [PageDisplaySettings] draws the whole box on it): the front page
@@ -497,43 +497,43 @@ BestFor=Structured content, several sites or several languages from one installa
 Stack=The Exponential 6 kernel in plain PHP, no Symfony; SQLite, MySQL, MariaDB, PostgreSQL, MongoDB or Oracle
 Admin=The admin4 administration and the editor siteaccess, in more than 150 languages, with the help center built in
 Features=Customizable content model, versions and translations, roles and policies, multisite, a shop, workflows, REST and GraphQL, Exponential Layouts, Exponential Velocity
-PHP=8.0 to 8.5 (7.4 usable without support)
+PHP=8.0 to 8.6 (7.4 usable without support); newest release 6.0.14
 Learning=One stack: PHP and Exponential's templates; installs with two commands on SQLite
 
 [ChooseProduct_platform]
-What=The Symfony based family of Exponential: Legacy, Nexus and DXP, the free continuation of eZ Platform and Ibexa Open Source
+What=The Symfony based family of Exponential: Legacy, Nexus and DXP, the free continuation of eZ Platform and Ibexa Open Source, with a release line for every platform generation from v2 to v6
 BestFor=Teams that build on Symfony
-Stack=Symfony 3.4, 5.4 or 7.4 by distribution and line; the Exponential 6 kernel in Legacy and the older Nexus lines
-Admin=The platform's Symfony administration; Legacy and the older Nexus lines add the Exponential administration
-Features=By distribution: Exponential Layouts in Nexus and in Legacy 4.6 and 5.0, none in DXP
-PHP=By distribution and line (see each one)
+Stack=Symfony 3.4, 5.4, 7.4 LTS or 8 by generation (7x Synergy); the Exponential 6 kernel in Legacy and Nexus through the legacy bridge
+Admin=The platform's Symfony administration; Legacy and Nexus add the Exponential administration
+Features=By distribution: Exponential Platform Layouts in Nexus and in Legacy 4.6, 5.0 and 6.0; the Multi-Kernel Bridge for other applications next to the platform
+PHP=By distribution and line, 7.3 to 8.7 (see each one)
 Learning=Symfony, plus Exponential 6 where it is included
 
 [ChooseProduct_platform_legacy]
 What=A Symfony platform with a full Exponential 6 inside: two kernels share one database
 BestFor=Existing Exponential sites that want Symfony next to them, and teams that need both stacks at once
-Stack=Symfony 3.4, 5.4 or 7.4 by line, with the Exponential 6 kernel through the legacy bridge
+Stack=Five lines, one per platform generation: 2.5 (Symfony 3.4), 3.3 and 4.6 (Symfony 5.4), 5.0 (Symfony 7.4 LTS) and 6.0 (Symfony 8), each with the Exponential 6 kernel through the legacy bridge
 Admin=The Exponential administration next to the platform's Symfony administration
-Features=The Exponential 6 kernel next to the Symfony platform; Exponential Layouts on the 4.6 and 5.0 lines
-PHP=By line, 7.4 to 8.5
+Features=The Exponential 6 kernel next to the Symfony platform; Exponential Platform Layouts on the 4.6, 5.0 and 6.0 lines
+PHP=By line: 7.1.3 or later on 2.5, 8.0 or later on 3.3, 7.4 to 8.6 on 4.6, 8.3 or later on 5.0, 8.4 or later on 6.0
 Learning=Two stacks: Symfony and Exponential 6
 
 [ChooseProduct_platform_nexus]
-What=A finished website project: the Symfony platform with the media site, its designs and demo content
+What=A finished website project: the Symfony platform with the media site, its designs and demo content, and Exponential 6 next to it on every line
 BestFor=Agencies and teams that want a complete website with demo content and a page builder in minutes
-Stack=Symfony 3.4, 5.4 or 7.4 by line; the Exponential 6 kernel up to the 1.2.0.x line
-Admin=The platform's Symfony administration and the Exponential Layouts page builder
-Features=Exponential Layouts, Tags, the site API and the media site's demo content
-PHP=By line, 8.0 to 8.5 (8.4 or later on 1.3.0.x)
-Learning=Symfony, plus Exponential 6 on the older lines; always install with a version
+Stack=Five lines: 1.0.0.x (Symfony 3.4), 1.1.0.x and 1.2.0.x (Symfony 5.4), 1.3.0.x (Symfony 7.4 LTS) and Nexus 6 (Symfony 8); the Exponential 6 kernel through the legacy bridge on every line
+Admin=The platform's Symfony administration, the Exponential administration and the Exponential Platform Layouts page builder
+Features=Exponential Platform Layouts, Tags, the site API and the media site's demo content on SQLite, MariaDB, MySQL or PostgreSQL
+PHP=By line, 8.0 or later; 8.4 or later on 1.3.0.x and Nexus 6
+Learning=Symfony and Exponential 6; always install with a version
 
 [ChooseProduct_platform_dxp]
-What=A Symfony-only digital experience platform, the free continuation of eZ Platform and Ibexa Open Source
+What=A Symfony-only digital experience platform, the free continuation of eZ Platform and Ibexa Open Source, on 7x packages from 2.5 to DXP v3.0
 BestFor=New Symfony projects, and teams leaving eZ Platform or Ibexa Open Source for current PHP
-Stack=Symfony 7.4 LTS (Platform v5), without the Exponential 6 kernel
-Admin=The platform's admin UI; no layouts editor, approval workflow or scheduler
+Stack=DXP v3.0 (Platform 6, Symfony 8), DXP 5.x (Platform v5, Symfony 7.4 LTS), 4.6, 3.3 and 2.5; the Exponential 6 kernel only on the Legacy Bridge lines
+Admin=The platform's admin UI
 Features=REST, GraphQL, the HTTP cache, Solr and core search
-PHP=8.3 or later (the 4.6 branch: 7.4 to 8.5)
+PHP=8.4 to 8.7 on DXP v3.0, 8.3 to 8.7 on 5.x, 7.4 to 8.7 on 4.6
 Learning=Symfony only
 
 [ChooseProduct_basic]
@@ -542,8 +542,74 @@ BestFor=Education, personal use and very small sites
 Stack=Exponential Basic in PHP, no Symfony; MySQL, PostgreSQL, SQLite or Informix
 Admin=A user website and an admin website of its own
 Features=A simple personal home page CMS, extendable through settings
-PHP=8.2 or later
+PHP=7.4 to 8.6; newest release 2.4.0.11
 Learning=Small and easy to understand
+
+# "Release lines and documentation" (exp_doc/release_lines.tpl): one table per product with every stable release line
+# from v2 to v6 (the platform generation), its newest release, PHP, framework, status and the documentation entry
+# points of that line. Drawn on the page of every product, the page of every choice and each product's landing page
+# (the family's page shows its members' lines), so all of them show the same facts. Every version was read from the
+# repositories' tags and GitHub releases, every PHP range from composer.json at that tag (and the help center's DXP
+# lines page, DISTRIBUTIONS.md, for the tested ranges) on 2026-12-26; every link answered 200. Update the versions
+# here when a line releases; never add a line or a fact those sources do not state.
+[ReleaseLineSettings]
+# enabled or disabled
+Enabled=enabled
+# The products, their ProductList paths, in this order; each has a [ReleaseLines_<path, "_" for "/">] group
+Products[]
+Products[]=exponential
+Products[]=platform/legacy
+Products[]=platform/nexus
+Products[]=platform/dxp
+Products[]=basic
+# A family's landing page shows the lines of its members: Members[<path>]=<path>;<path>...
+Members[]
+Members[platform]=platform/legacy;platform/nexus;platform/dxp
+# The date the versions were checked (shown under the heading)
+Checked=December 26, 2026
+
+# Lines[]=<generation>;<release line>;<newest release>;<PHP>;<framework>;<status>;<label>><address>|<label>><address>...
+# status: current, maintained (both Supported) or manuals (the manuals of a line before 6.0)
+[ReleaseLines_exponential]
+Text=Exponential 6.0 is the release line; the manuals of the earlier lines stay online next to it. se7enxweb/exponential on Packagist.
+Lines[]
+Lines[]=v6;6.0;6.0.14 (6.0.15 in development);8.0 to 8.6 (7.4 usable without support);none, plain PHP;current;Technical manual 6.x>exponential/6/technical-manual|Reference 6.x>exponential/6/technical-manual/reference|User manual 6.x>exponential/6/user-manual|Headless and REST API>exphelp/viewer/bc/6.0/headless-api.md|Installing 6.0>exphelp/viewer/INSTALL.md|Updating 6.0>exphelp/viewer/UPDATE.md
+Lines[]=v5;5.x;upgrades to 6.0;see the 5.x manual;none, plain PHP;manuals;Technical manual 5.x>exponential/5/technical-manual|Reference 5.x>exponential/5/technical-manual/reference|User manual 5.x>exponential/5/user-manual|Upgrading>exponential/upgrading
+Lines[]=v4;4.x (4.3 to 4.7);upgrades to 6.0;see the 4.x manual;none, plain PHP;manuals;Technical manual 4.x>exponential/4/technical-manual|Reference 4.x>exponential/4/technical-manual/reference|User manual 4.x>exponential/4/user-manual|Upgrading>exponential/upgrading
+Lines[]=v3;3.x (3.6 to 3.10);upgrades to 6.0;see the 3.x manual;none, plain PHP;manuals;Technical manual 3.10>exponential/3.10/technical-manual|Reference 3.10>exponential/3.10/technical-manual/reference|User manual 3.10>exponential/3.10/user-manual|Upgrading>exponential/upgrading
+
+[ReleaseLines_platform_legacy]
+Text=One line per platform generation, each with its own branch and tags; the Exponential 6 kernel runs inside every line through the legacy bridge. se7enxweb/exponential-platform-legacy on Packagist.
+Lines[]
+Lines[]=v6;6.0 (branch 6.x);v6.0.0.0;8.4 or later, tested 8.4 to 8.6;Symfony 8 (7x Synergy 8.2);current;Platform Legacy 6>exphelp/viewer/help/dxp-developers/platform-legacy-6.md|DXP v3.0 with Legacy Bridge>exphelp/viewer/help/dxp-developers/dxp-lines-on-7x-packages.md#the-legacy-bridge-lines|Legacy bridge>exphelp/viewer/features/6.0/legacy-bridge.md|Exponential 6 reference>exponential/6/technical-manual/reference
+Lines[]=v5;5.0 (branch 5.x);v5.0.3.12;8.3 or later, tested 8.3 to 8.6;Symfony 7.4 LTS;maintained;DXP 5.x>exphelp/viewer/help/dxp-developers/dxp-lines-on-7x-packages.md#dxp-5x|REST API>exphelp/viewer/help/dxp-developers/the-rest-api.md|Legacy bridge>exphelp/viewer/features/6.0/legacy-bridge.md|Exponential 6 reference>exponential/6/technical-manual/reference
+Lines[]=v4;4.6 (branch 4.6.x);v4.6.23.16;7.4 to 8.6, supported from 8.0;Symfony 5.4 (7x Synergy);maintained;DXP 4.6>exphelp/viewer/help/dxp-developers/dxp-lines-on-7x-packages.md#dxp-46|REST API>exphelp/viewer/help/dxp-developers/the-rest-api.md|Legacy bridge>exphelp/viewer/features/6.0/legacy-bridge.md|Exponential 6 reference>exponential/6/technical-manual/reference
+Lines[]=v3;3.3 (branch 3.x);v3.3.44.22;8.0 or later, tested 8.0 to 8.5;Symfony 5.4 (7x Synergy);maintained;DXP 3.3>exphelp/viewer/help/dxp-developers/dxp-lines-on-7x-packages.md#dxp-33|eZ Platform developer documentation>platform/confluence/developer|Exponential 6 reference>exponential/6/technical-manual/reference
+Lines[]=v2;2.5 (branch master);v2.5.0.15;7.1.3 or later and 8.x, tested 8.1 to 8.6;Symfony 3.4 LTS (7x Synergy);maintained;DXP 2.5>exphelp/viewer/help/dxp-developers/dxp-lines-on-7x-packages.md#dxp-25|Exponential 5.x developer documentation>platform/confluence/ezp|eZ Platform developer documentation>platform/confluence/developer|Exponential 6 reference>exponential/6/technical-manual/reference
+
+[ReleaseLines_platform_nexus]
+Text=One line per platform generation; install with a version (for example se7enxweb/exponential-platform-nexus:1.3.0.16). The default branch master carries the v2.5.0.x tags of the 2.5 generation (newest v2.5.0.14).
+Lines[]
+Lines[]=v6;6.0.0.x (Nexus 6);v6.0.0.1;8.4 or later, tested 8.4 to 8.6;Symfony 8 (7x Synergy 8.2);current;Nexus 6>exphelp/viewer/help/dxp-developers/nexus-6.md|Every Nexus line>exphelp/viewer/help/dxp-developers/nexus-6.md#every-nexus-line|DXP v3.0: start here>exphelp/viewer/help/dxp-developers/dxp-v3/README.md|Exponential 6 reference>exponential/6/technical-manual/reference
+Lines[]=v5;1.3.0.x;1.3.0.16;8.4 or later, tested 8.4 to 8.6;Symfony 7.4 LTS (7x Synergy);current;Nexus with both kernels>exphelp/viewer/help/dxp-developers/nexus-dual-kernel/README.md|Nexus starter>exphelp/viewer/features/6.0/platform-nexus-starter.md|DXP 5.x>exphelp/viewer/help/dxp-developers/dxp-lines-on-7x-packages.md#dxp-5x|Exponential 6 reference>exponential/6/technical-manual/reference
+Lines[]=v4;1.2.0.x;v1.2.0.11;8.2 or later, tested 8.2 to 8.6;Symfony 5.4 (7x Synergy);maintained;Every Nexus line>exphelp/viewer/help/dxp-developers/nexus-6.md#every-nexus-line|DXP 4.6>exphelp/viewer/help/dxp-developers/dxp-lines-on-7x-packages.md#dxp-46|Exponential 6 reference>exponential/6/technical-manual/reference
+Lines[]=v3;1.1.0.x;v1.1.0.17;8.0 or later, tested 8.0 to 8.6;Symfony 5.4 (7x Synergy);maintained;Every Nexus line>exphelp/viewer/help/dxp-developers/nexus-6.md#every-nexus-line|DXP 3.3>exphelp/viewer/help/dxp-developers/dxp-lines-on-7x-packages.md#dxp-33|Exponential 6 reference>exponential/6/technical-manual/reference
+Lines[]=v2;1.0.0.x;1.0.0.18;8.0 or later, tested 8.1 to 8.6;Symfony 3.4 LTS (7x Synergy);maintained;Every Nexus line>exphelp/viewer/help/dxp-developers/nexus-6.md#every-nexus-line|DXP 2.5>exphelp/viewer/help/dxp-developers/dxp-lines-on-7x-packages.md#dxp-25|eZ Platform developer documentation>platform/confluence/developer|Exponential 6 reference>exponential/6/technical-manual/reference
+
+[ReleaseLines_platform_dxp]
+Text=The metapackage se7enxweb/exponential-platform-dxp and its project skeletons, Symfony only; the Legacy Bridge lines (v1.2.0.0, v1.4.0.0, v1.5.0.0) are the base of Exponential Platform Legacy.
+Lines[]
+Lines[]=v6;DXP v3.0 (Platform 6, branch 6.0);v6.0.0.2, skeleton v3.0.0.1;8.4 to 8.7, tested to 8.6;Symfony 8 (7x Synergy 8.2);current;DXP v3.0: start here>exphelp/viewer/help/dxp-developers/dxp-v3/README.md|Release notes DXP v3.0>exphelp/viewer/help/dxp-developers/dxp-v3/release-notes-dxp-v3-0.md|REST API>exphelp/viewer/help/dxp-developers/the-rest-api.md|GraphQL>exphelp/viewer/help/dxp-developers/graphql-and-graphiql.md
+Lines[]=v5;DXP 5.x (Platform v5, branch 5.x);v0.0.0.8, skeleton v2.0.0.10;8.3 to 8.7;Symfony 7.4 LTS (7x Synergy);current;DXP 5.x>exphelp/viewer/help/dxp-developers/dxp-lines-on-7x-packages.md#dxp-5x|The DXP skeleton>exphelp/viewer/features/6.0/platform-dxp-skeleton.md|REST API>exphelp/viewer/help/dxp-developers/the-rest-api.md|GraphQL>exphelp/viewer/help/dxp-developers/graphql-and-graphiql.md
+Lines[]=v4;4.6 (branch 4.6);v4.6.33.1, v4x skeleton v1.0.0.7;7.4 to 8.7, tested 7.4 to 8.6;Symfony 5.4 (7x Synergy);maintained;DXP 4.6>exphelp/viewer/help/dxp-developers/dxp-lines-on-7x-packages.md#dxp-46|The v4x skeleton>exphelp/viewer/help/dxp-developers/the-v4x-skeleton.md|REST API>exphelp/viewer/help/dxp-developers/the-rest-api.md
+Lines[]=v3;3.3 (branch 3.3);v3.3.44.4;7.3 to 8.5;Symfony 5.4 (7x Synergy);maintained;DXP 3.3>exphelp/viewer/help/dxp-developers/dxp-lines-on-7x-packages.md#dxp-33|eZ Platform developer documentation>platform/confluence/developer|Technical documentation>platform/confluence/techdoc
+Lines[]=v3;3.2 (Exponential Platform, branch 3.2);v3.2.13;7.4 or 8.x;Symfony 5;maintained;Exponential Platform 3.2>exphelp/viewer/DISTRIBUTIONS.md#exponential-platform-329|eZ Platform developer documentation>platform/confluence/developer
+Lines[]=v2;2.5 (branch 2.5);v2.5.32.3;7.4 to 8.5;Symfony 3.4 LTS (7x Synergy);maintained;DXP 2.5>exphelp/viewer/help/dxp-developers/dxp-lines-on-7x-packages.md#dxp-25|eZ Platform developer documentation>platform/confluence/developer|Technical documentation>platform/confluence/techdoc
+
+[ReleaseLines_basic]
+Text=A code base of its own with its own website, basic.exponential.earth. se7enxweb/exponentialbasic on Packagist.
+Lines[]
+Lines[]=v2;2.4.0.x;v2.4.0.11;7.4 to 8.6 (composer.json 7.4 or later);none, plain PHP;current;Exponential Basic>exphelp/viewer/DISTRIBUTIONS.md#exponential-basic|Website and documentation>https://basic.exponential.earth|README and installation>https://github.com/se7enxweb/exponentialbasic#installation-via-composer--packagist
 
 # "Community and partner distributions" (exp_doc/landing_partners.tpl) on the page of every product and, with the
 # "How to choose" lines below, on the page of every choice ([PageDisplaySettings]); never on the front page. They are
@@ -564,18 +630,18 @@ Needs[]
 Needs[]=cjw_nexus;You want a ready-made Symfony site with the CJW JAC example content on the eZ Platform 2.5 APIs
 Needs[]=cjw_starter;You want the CJW design and starter content in German and English on the Exponential 6 kernel
 
-# se7enxweb/cjw-exponential-platform-nexus (1.0.0.16), its ready-to-run starter se7enxweb/cjw-exponential-platform-nexus-starter
+# se7enxweb/cjw-exponential-platform-nexus (1.0.0.19, 2026-12-21), its ready-to-run starter se7enxweb/cjw-exponential-platform-nexus-starter
 # and the example data se7enxweb/cjw-exponential-media-site-data
 [PartnerProduct_cjw_nexus]
 Name=CJW Exponential Platform Nexus
 Status=current
-Text=The CJW distribution of Exponential Platform Nexus: Platform Legacy with the Netgen media site, Exponential Layouts and Tags on the eZ Platform 2.5 kernel APIs, with the CJW JAC example site and the Composer vendor files included.
+Text=The CJW distribution of Exponential Platform Nexus: Platform Legacy with the Netgen media site, Exponential Platform Layouts and Tags on the eZ Platform 2.5 kernel APIs, with the CJW JAC example site and the Composer vendor files included.
 What=Exponential Platform Nexus with the CJW JAC example site: a Symfony platform on the eZ Platform 2.5 APIs with Exponential 6 inside
 BestFor=Symfony based Exponential Platform (Legacy) web applications that start from a complete example site
 Stack=Symfony 3.4 with ezpublish-kernel 7.5 (the eZ Platform 2.5 API) and the Exponential 6 legacy kernel (6.0.12 or later) through the legacy bridge; MySQL, SQLite, PostgreSQL or Oracle
 Admin=The platform's admin UI, the Netgen AdminUI bundle and the Exponential 6 administration
-Features=Netgen media site, Exponential Layouts, Tags, the Netgen site API, GraphQL, the HTTP cache, Solr search, RichText and XmlText fields; a ready-to-run starter tuned for SQLite
-PHP=8.0 to 8.5 (8.5 recommended)
+Features=Netgen media site, Exponential Platform Layouts, Tags, the Netgen site API, GraphQL, the HTTP cache, Solr search, RichText and XmlText fields; a ready-to-run starter tuned for SQLite
+PHP=8.0 to 8.6 (composer.json from 7.1.3)
 Learning=Two kernels: Symfony and Twig, and Exponential's templates for the legacy side
 Links[]
 Links[]=install;https://github.com/se7enxweb/cjw-exponential-platform-nexus/blob/master/doc/INSTALL.md
@@ -656,18 +722,18 @@ Links[]
 Links[]=source;https://github.com/se7enxweb/exponential-starter
 Links[]=product;exponential
 
-# se7enxweb/exponential-platform-legacy-starter, tag 1.0.0.2 (2026-11-04): composer.json se7enxweb/exponential-platform-legacy
-# (exponential-platform-dxp dev-5.x-LB, legacy-bridge ^5.0, Netgen Layouts), .env DATABASE_URL sqlite, vendor/, no database file
+# se7enxweb/exponential-platform-legacy-starter, tag 1.0.0.4 (2026-12-23): composer.json PHP >=8.3, exponential-platform-dxp ~1.4.0.0
+# (DXP 5.x with Legacy Bridge), legacy-bridge ^5.0.15, Exponential Platform Layouts, .env DATABASE_URL sqlite, vendor/, no database file
 [Starter_platform_legacy_starter]
 Name=Exponential Platform Legacy Starter Distribution (EPLSD)
-Version=1.0.0.2
+Version=1.0.0.4
 Kind=distribution
 Product=platform/legacy
 Text=Exponential Platform Legacy v5 with the Composer vendor directory in the repository and SQLite set up in .env: Symfony 7.4 LTS with a full Exponential 6 inside.
 What=The Platform v5 project skeleton of Exponential Platform Legacy, with the legacy bridge enabled by default
 Starts=Exponential Platform Legacy, the Platform v5 (5.0) line: the Platform v5 kernel and the Exponential 6 kernel side by side
 BestFor=Teams that want Symfony 7.4 and the Exponential 6 administration, templates and extensions in one project
-Stack=Symfony 7.4 LTS with the legacy bridge and Exponential Layouts; SQLite by default, MySQL, MariaDB or PostgreSQL by DATABASE_URL; Composer vendor directory included
+Stack=Symfony 7.4 LTS with the legacy bridge and Exponential Platform Layouts; SQLite by default, MySQL, MariaDB or PostgreSQL by DATABASE_URL; Composer vendor directory included
 PHP=8.3 or later
 Run=Clone the repository: the vendor directory is in it, so the README's Composer step is done. For SQLite set MESSENGER_TRANSPORT_DSN=sync:// in .env.local (README step 2); the install command creates the database; the README lists the steps for the assets and the REST key before the start
 Commands[]
@@ -680,18 +746,18 @@ Links[]
 Links[]=source;https://github.com/se7enxweb/exponential-platform-legacy-starter
 Links[]=product;platform/legacy
 
-# se7enxweb/exponential-platform-nexus-starter, tag 1.0.0.1 (2026-11-04): PHP >=8.4, se7enxweb/exponential-platform-dxp and the
+# se7enxweb/exponential-platform-nexus-starter, tag 1.0.0.6 (2026-12-23; 2.x: 2.0.0.1): PHP >=8.4, exponential-platform-dxp ~0.0.0.8, legacy-bridge ^5.0.15 and the
 # Netgen media site packages, .env DATABASE_URL sqlite, var/data_dev.db, vendor/; help center features/6.0/platform-nexus-starter.md
 [Starter_platform_nexus_starter]
 Name=Exponential Platform Nexus Starter Distribution (EPNSD)
-Version=1.0.0.1
+Version=1.0.0.6
 Kind=distribution
 Product=platform/nexus
-Text=The Nexus v5 site as a repository of its own, with the Composer vendor directory and the SQLite database var/data_dev.db already included.
+Text=The Nexus site as a repository of its own, with the Composer vendor directory, both kernels and the SQLite demo database already included. Branch 1.x (releases 1.0.0.x) follows Nexus 1.3.0.x; branch 2.x (newest 2.0.0.1) follows Nexus 6 on DXP v3.0 and Symfony 8.
 What=The Exponential Platform Nexus v5 site: the 7x fork of the Netgen media site blueprint on Platform v5
-Starts=Exponential Platform Nexus as on the 1.3.0.x line (Platform v5), without the Exponential 6 kernel
-BestFor=A finished Symfony website with Exponential Layouts and demo content, to try or to build on
-Stack=Symfony 7.4 LTS with Exponential Layouts, Tags and the Netgen site API; SQLite by default (var/data_dev.db included), MySQL, MariaDB or PostgreSQL by DATABASE_URL; Composer vendor directory included
+Starts=Exponential Platform Nexus 1.3.0.x (Platform v5) with the Exponential 6 kernel through Legacy Bridge 5; the 2.x branch starts Nexus 6
+BestFor=A finished Symfony website with Exponential Platform Layouts and demo content, to try or to build on
+Stack=Symfony 7.4 LTS with Exponential Platform Layouts, Tags, the site API and the Exponential 6 kernel; SQLite by default (var/data_dev.db included), MySQL, MariaDB or PostgreSQL by DATABASE_URL; Composer vendor directory included
 PHP=8.4 or later (tested on 8.5)
 Run=Clone the repository: the vendor directory and the SQLite database are in it, so the README's Composer and install steps are done. Build the assets with Node.js 22 and Yarn and create the REST key as the README's steps 6 to 12 say, then start the Symfony server
 Commands[]
@@ -709,7 +775,7 @@ Links[]=product;platform/nexus
 # vhost.template DocumentRoot web); help center DISTRIBUTIONS.md: "a ready-to-run copy tuned for SQLite. Install it with git clone."
 [Starter_cjw_nexus_starter]
 Name=CJW Exponential Platform Nexus Starter
-Version=1.0.0.8
+Version=1.0.0.11
 Kind=distribution
 Product=platform/nexus
 Partner=cjw_nexus
@@ -718,7 +784,7 @@ What=CJW Exponential Platform Nexus with its CJW example site, as a ready-to-run
 Starts=Exponential Platform Nexus 1.0.0.x (the eZ Platform 2.5 generation) with the Exponential 6 kernel through the legacy bridge
 BestFor=Trying the CJW example site, and Symfony based Exponential Platform (Legacy) applications that start from it
 Stack=Symfony 3.4 with the Exponential 6 kernel; SQLite (var/data_dev.db and var/data_prod.db included); Composer vendor directory included
-PHP=8.3 to 8.5
+PHP=8.0 to 8.6 (composer.json from 7.1.3)
 Run=Install it with git clone and point a web server at its web/ folder; the repository carries the Apache and Nginx configurations in doc/apache2 and doc/nginx
 Commands[]
 Commands[]=git clone https://github.com/se7enxweb/cjw-exponential-platform-nexus-starter.git
@@ -727,14 +793,14 @@ Links[]
 Links[]=source;https://github.com/se7enxweb/cjw-exponential-platform-nexus-starter
 Links[]=product;platform/nexus
 
-# se7enxweb/exponential-platform-dxp-starter, tag 1.0.0.0 (2026-04-26): composer.json se7enxweb/exponential-platform-dxp-skeleton,
+# se7enxweb/exponential-platform-dxp-starter, tag 1.0.0.3 (2026-12-20; 2.x: 2.0.0.1, DXP ~6.0.0.1, PHP 8.4 to 8.7): composer.json se7enxweb/exponential-platform-dxp-skeleton,
 # PHP >=8.3, .env DATABASE_URL sqlite, var/data_dev.db, vendor/
 [Starter_platform_dxp_starter]
 Name=Exponential Platform DXP Starter Distribution (EPDSD)
-Version=1.0.0.0
+Version=1.0.0.3
 Kind=distribution
 Product=platform/dxp
-Text=Exponential Platform DXP v5 as a ready-to-run repository: the skeleton with the Composer vendor directory and the SQLite database var/data_dev.db included.
+Text=Exponential Platform DXP v5 as a ready-to-run repository: the skeleton with the Composer vendor directory and the SQLite database var/data_dev.db included. The 2.x line (newest 2.0.0.1) is the same for DXP v3.0 on Symfony 8 and PHP 8.4 to 8.7.
 What=The Platform v5 skeleton of Exponential Platform DXP, with no legacy bridge and no Exponential 6 kernel
 Starts=Exponential Platform DXP, Platform v5
 BestFor=Trying the Symfony-only platform, and new Symfony projects

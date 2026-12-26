@@ -4,6 +4,8 @@
    - the hero (.a4-help-hero): the product it belongs to, the product's name with its Supported badge, its short text
      (the description of the container's Metadata attribute) and its links ([ProductLanding_<path>] Links[]:
      install, upgrade, GitHub, Packagist, the website), exp_doc/product_links.tpl;
+   - its release lines from v2 to v6 with their newest releases, PHP and documentation links
+     (exp_doc/release_lines.tpl, [ReleaseLineSettings]; on the family's page its members' lines);
    - its sections as cards (the container's children without [ProductLandingSettings] HideSectionClasses[], at most
      MaxSections, then a link to all of them), exp_doc/product_cards.tpl: a manual with its versions, a product with
      its text and badge, any other section with its number of pages;
@@ -28,6 +30,9 @@
     <p class="a4-help-hero-actions">{include uri='design:exp_doc/product_links.tpl' links=$landing.links}</p>
 {/if}
 </section>
+
+{* every release line of the product (of its members on the family's page) with its documentation *}
+{include uri='design:exp_doc/release_lines.tpl' lines_of=$landing.key}
 
 {if $landing.sections|count}
 <section class="exp-doc-landing-section" aria-labelledby="exp-doc-product-sections-title">
