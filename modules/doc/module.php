@@ -16,6 +16,14 @@
  *   doc/ratings  the newest ratings of pages (ezstarrating_data, never who rated), newest first: (manual) (version)
  *                (range) as for doc/recent, (stars)/<least stars>, (offset) (limit), (feed)/atom; at its URL alias
  *                [RecentSettings] RatingsPath, "recent/ratings".
+ *   doc/customtags  the custom tag gallery (classes/expdoccustomtags.php): every library tag of the kernel's registry
+ *                with its stored ezxml example, attributes and each output rendered live. (family)/<family> and
+ *                (search)/<text> filter the list, (offset)/<n> pages it, (tag)/<id> is one tag's page with every output
+ *                and the API form. The search form posts; the view redirects to the list with the search as a view
+ *                parameter. At its URL alias [CustomTagGallerySettings] Path, "custom-tags"; the policy doc/read.
+ *   doc/customtagroadmap  the planned custom tags (share/customtags/roadmap.json) with their status against the
+ *                registry: (family)/<family>, (status)/available|next|planned, (offset)/<n>. At its URL alias
+ *                [CustomTagGallerySettings] RoadmapPath, "custom-tags/roadmap"; the policy doc/read.
  *   doc/comment  POST only: a reader's comment on a page or a reply to a comment (classes/expdoccomment.php); held
  *                for moderation by the review hold, then back to the page with (comment)/held. The policy doc/read, and
  *                content/create of the comment class where it is stored.
@@ -60,6 +68,18 @@ $ViewList['ratings'] = array( 'script' => 'ratings.php',
                               'single_post_actions' => array( 'FilterButton' => 'Filter' ),
                               'post_action_parameters' => array( 'Filter' => array( 'Manual' => 'Manual', 'Version' => 'Version',
                                                                                    'Range' => 'Range', 'Stars' => 'Stars', 'Limit' => 'Limit' ) ) );
+$ViewList['customtags'] = array( 'script' => 'customtags.php',
+                                 'functions' => array( 'read' ),
+                                 'params' => array(),
+                                 'unordered_params' => array( 'family' => 'Family', 'search' => 'Search', 'tag' => 'Tag', 'offset' => 'Offset' ),
+                                 'single_post_actions' => array( 'SearchButton' => 'Search' ),
+                                 'post_action_parameters' => array( 'Search' => array( 'Family' => 'Family', 'Search' => 'SearchText' ) ) );
+$ViewList['customtagroadmap'] = array( 'script' => 'customtagroadmap.php',
+                                       'functions' => array( 'read' ),
+                                       'params' => array(),
+                                       'unordered_params' => array( 'family' => 'Family', 'status' => 'Status', 'offset' => 'Offset' ),
+                                       'single_post_actions' => array( 'FilterButton' => 'Filter' ),
+                                       'post_action_parameters' => array( 'Filter' => array( 'Family' => 'Family', 'Status' => 'Status' ) ) );
 $ViewList['comment'] = array( 'script' => 'comment.php',
                               'functions' => array( 'read' ),
                               'params' => array(),

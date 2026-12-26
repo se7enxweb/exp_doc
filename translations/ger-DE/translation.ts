@@ -2116,4 +2116,375 @@
         <translation>Betreuer:</translation>
     </message>
 </context>
+<context>
+    <name>design/exp_doc/customtags</name>
+    <message>
+        <source>Aliases</source>
+        <translation>Aliasse</translation>
+    </message>
+    <message>
+        <source>All</source>
+        <translation>Alle</translation>
+    </message>
+    <message>
+        <source>All families</source>
+        <translation>Alle Familien</translation>
+    </message>
+    <message>
+        <source>Any status</source>
+        <translation>Jeder Status</translation>
+    </message>
+    <message>
+        <source>Anything</source>
+        <translation>Alles</translation>
+    </message>
+    <message>
+        <source>At least %min</source>
+        <translation>Mindestens %min</translation>
+    </message>
+    <message>
+        <source>At least %min characters</source>
+        <translation>Mindestens %min Zeichen</translation>
+    </message>
+    <message>
+        <source>At most %max</source>
+        <translation>Höchstens %max</translation>
+    </message>
+    <message>
+        <source>At most %max characters</source>
+        <translation>Höchstens %max Zeichen</translation>
+    </message>
+    <message>
+        <source>Attribute</source>
+        <translation>Attribut</translation>
+    </message>
+    <message>
+        <source>Attributes</source>
+        <translation>Attribute</translation>
+    </message>
+    <message>
+        <source>Available</source>
+        <translation>Verfügbar</translation>
+    </message>
+    <message>
+        <source>Block</source>
+        <translation>Block</translation>
+    </message>
+    <message>
+        <source>Clear the filters</source>
+        <translation>Filter zurücksetzen</translation>
+    </message>
+    <message>
+        <source>Clear the search</source>
+        <translation>Suche zurücksetzen</translation>
+    </message>
+    <message>
+        <source>Coming in %version</source>
+        <translation>Kommt mit %version</translation>
+    </message>
+    <message>
+        <source>Consent facade</source>
+        <translation>Einwilligungsfassade</translation>
+    </message>
+    <message>
+        <source>Contains</source>
+        <translation>Enthält</translation>
+    </message>
+    <message>
+        <source>%count tags</source>
+        <translation>%count Tags</translation>
+    </message>
+    <message>
+        <source>Custom tag gallery</source>
+        <translation>Galerie der Custom Tags</translation>
+    </message>
+    <message>
+        <source>Custom tag roadmap</source>
+        <translation>Roadmap der Custom Tags</translation>
+    </message>
+    <message>
+        <source>Default</source>
+        <translation>Standard</translation>
+    </message>
+    <message>
+        <source>Default set</source>
+        <translation>Standardauswahl</translation>
+    </message>
+    <message>
+        <source>E-mail</source>
+        <translation>E-Mail</translation>
+    </message>
+    <message>
+        <source>Every custom tag of the Exponential library, rendered live from its stored form, with its attributes and outputs. New tags appear here as soon as they are part of the kernel.</source>
+        <translation>Jedes Custom Tag der Exponential-Bibliothek, live aus seiner gespeicherten Form dargestellt, mit seinen Attributen und Ausgaben. Neue Tags erscheinen hier, sobald sie Teil des Kernels sind.</translation>
+    </message>
+    <message>
+        <source>Facts</source>
+        <translation>Eckdaten</translation>
+    </message>
+    <message>
+        <source>Families</source>
+        <translation>Familien</translation>
+    </message>
+    <message>
+        <source>Family</source>
+        <translation>Familie</translation>
+    </message>
+    <message>
+        <source>Feeds</source>
+        <translation>Feeds</translation>
+    </message>
+    <message>
+        <source>Field</source>
+        <translation>Feld</translation>
+    </message>
+    <message>
+        <source>From %min to %max</source>
+        <translation>Von %min bis %max</translation>
+    </message>
+    <message>
+        <source>HTML</source>
+        <translation>HTML</translation>
+    </message>
+    <message>
+        <source>Inline</source>
+        <translation>Inline</translation>
+    </message>
+    <message>
+        <source>Inline (inside a paragraph)</source>
+        <translation>Inline (innerhalb eines Absatzes)</translation>
+    </message>
+    <message>
+        <source>JavaScript</source>
+        <translation>JavaScript</translation>
+    </message>
+    <message>
+        <source>Kind</source>
+        <translation>Art</translation>
+    </message>
+    <message>
+        <source>%min to %max characters</source>
+        <translation>%min bis %max Zeichen</translation>
+    </message>
+    <message>
+        <source>No</source>
+        <translation>Nein</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Keines</translation>
+    </message>
+    <message>
+        <source>No: switch it on with EnabledLibraryTags[]</source>
+        <translation>Nein: mit EnabledLibraryTags[] einschalten</translation>
+    </message>
+    <message>
+        <source>No tag matches the search.</source>
+        <translation>Kein Tag passt zur Suche.</translation>
+    </message>
+    <message>
+        <source>No tag with these filters.</source>
+        <translation>Kein Tag mit diesen Filtern.</translation>
+    </message>
+    <message>
+        <source>Nothing (an empty tag)</source>
+        <translation>Nichts (ein leeres Tag)</translation>
+    </message>
+    <message>
+        <source>Nothing loads from the service before the reader agrees</source>
+        <translation>Vom Dienst wird nichts geladen, bevor der Leser zustimmt</translation>
+    </message>
+    <message>
+        <source>One of</source>
+        <translation>Einer von</translation>
+    </message>
+    <message>
+        <source>Outputs</source>
+        <translation>Ausgaben</translation>
+    </message>
+    <message>
+        <source>Paragraphs, lists, tables and block tags</source>
+        <translation>Absätze, Listen, Tabellen und Block-Tags</translation>
+    </message>
+    <message>
+        <source>Planned</source>
+        <translation>Geplant</translation>
+    </message>
+    <message>
+        <source>Plan of %date.</source>
+        <translation>Plan vom %date.</translation>
+    </message>
+    <message>
+        <source>Print</source>
+        <translation>Druck</translation>
+    </message>
+    <message>
+        <source>Purpose</source>
+        <translation>Zweck</translation>
+    </message>
+    <message>
+        <source>Reference page</source>
+        <translation>Referenzseite</translation>
+    </message>
+    <message>
+        <source>Rendered example</source>
+        <translation>Dargestelltes Beispiel</translation>
+    </message>
+    <message>
+        <source>Required</source>
+        <translation>Pflicht</translation>
+    </message>
+    <message>
+        <source>REST and GraphQL</source>
+        <translation>REST und GraphQL</translation>
+    </message>
+    <message>
+        <source>Roadmap</source>
+        <translation>Roadmap</translation>
+    </message>
+    <message>
+        <source>Rules</source>
+        <translation>Regeln</translation>
+    </message>
+    <message>
+        <source>Schemes</source>
+        <translation>Schemata</translation>
+    </message>
+    <message>
+        <source>Search</source>
+        <translation>Suchen</translation>
+    </message>
+    <message>
+        <source>Search the tags</source>
+        <translation>Tags durchsuchen</translation>
+    </message>
+    <message>
+        <source>Show</source>
+        <translation>Anzeigen</translation>
+    </message>
+    <message>
+        <source>Since</source>
+        <translation>Seit</translation>
+    </message>
+    <message>
+        <source>Since %version</source>
+        <translation>Seit %version</translation>
+    </message>
+    <message>
+        <source>Status</source>
+        <translation>Status</translation>
+    </message>
+    <message>
+        <source>Stored form (ezxml)</source>
+        <translation>Gespeicherte Form (ezxml)</translation>
+    </message>
+    <message>
+        <source>Tag</source>
+        <translation>Tag</translation>
+    </message>
+    <message>
+        <source>Text and inline tags</source>
+        <translation>Text und Inline-Tags</translation>
+    </message>
+    <message>
+        <source>Text only</source>
+        <translation>Nur Text</translation>
+    </message>
+    <message>
+        <source>The custom tag library is part of Exponential 6.0.15. This site shows it once it runs that version.</source>
+        <translation>Die Custom-Tag-Bibliothek ist Teil von Exponential 6.0.15. Diese Website zeigt sie, sobald sie mit dieser Version läuft.</translation>
+    </message>
+    <message>
+        <source>The custom tags planned for the Exponential library: one tag for each purpose, drawn from a survey of other systems, schema.org and industry kits. A tag shows as available as soon as it is part of the kernel.</source>
+        <translation>Die für die Exponential-Bibliothek geplanten Custom Tags: ein Tag je Zweck, aus einem Vergleich mit anderen Systemen, schema.org und Branchenpaketen. Ein Tag wird als verfügbar angezeigt, sobald es Teil des Kernels ist.</translation>
+    </message>
+    <message>
+        <source>The example above, rendered live by this site in each output.</source>
+        <translation>Das Beispiel oben, von dieser Website live in jeder Ausgabe dargestellt.</translation>
+    </message>
+    <message>
+        <source>This example is built from the definition: each attribute shows its default or a valid value.</source>
+        <translation>Dieses Beispiel ist aus der Definition erzeugt: Jedes Attribut zeigt seinen Standardwert oder einen gültigen Wert.</translation>
+    </message>
+    <message>
+        <source>This tag has no attributes.</source>
+        <translation>Dieses Tag hat keine Attribute.</translation>
+    </message>
+    <message>
+        <source>Trusted</source>
+        <translation>Vertrauenswürdig</translation>
+    </message>
+    <message>
+        <source>Type</source>
+        <translation>Typ</translation>
+    </message>
+    <message>
+        <source>Type it by hand in the source view, an import, a script or the REST and content APIs exactly like this; the editors write the same.</source>
+        <translation>Genau so von Hand in der Quellansicht, einem Import, einem Skript oder den REST- und Content-APIs eingeben; die Editoren schreiben dasselbe.</translation>
+    </message>
+    <message>
+        <source>Web</source>
+        <translation>Web</translation>
+    </message>
+    <message>
+        <source>Writes raw HTML; storing it needs the policy customtag/trusted</source>
+        <translation>Schreibt rohes HTML; zum Speichern ist die Richtlinie customtag/trusted nötig</translation>
+    </message>
+    <message>
+        <source>Yes</source>
+        <translation>Ja</translation>
+    </message>
+    <message>
+        <source>Yes: e-mail and print get a static form</source>
+        <translation>Ja: E-Mail und Druck erhalten eine statische Form</translation>
+    </message>
+    <message>
+        <source>Layout and text</source>
+        <translation>Layout und Text</translation>
+    </message>
+    <message>
+        <source>Text</source>
+        <translation>Text</translation>
+    </message>
+    <message>
+        <source>Media</source>
+        <translation>Medien</translation>
+    </message>
+    <message>
+        <source>Data and content</source>
+        <translation>Daten und Inhalte</translation>
+    </message>
+    <message>
+        <source>Content</source>
+        <translation>Inhalte</translation>
+    </message>
+    <message>
+        <source>Commerce and marketing</source>
+        <translation>Handel und Marketing</translation>
+    </message>
+    <message>
+        <source>Marketing</source>
+        <translation>Marketing</translation>
+    </message>
+    <message>
+        <source>Navigation</source>
+        <translation>Navigation</translation>
+    </message>
+    <message>
+        <source>Social</source>
+        <translation>Soziale Medien</translation>
+    </message>
+    <message>
+        <source>Forms</source>
+        <translation>Formulare</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation>Allgemein</translation>
+    </message>
+    <message>
+        <source>Forms and interaction</source>
+        <translation>Formulare und Interaktion</translation>
+    </message>
+</context>
 </TS>
