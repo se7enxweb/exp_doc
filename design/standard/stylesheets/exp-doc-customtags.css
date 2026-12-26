@@ -166,3 +166,50 @@
 .exp-doc-tags-family-list .a4-btn-primary:hover {
     color: var(--a4-on-accent);
 }
+/* the cards of a grid or row: no stacking margin between them */
+.exp-doc-tags-list > .a4-card,
+.exp-doc-tags-counts > .a4-card {
+    margin: 0;
+}
+/* a site design of its own color mode switch (html[data-exp-theme], the media designs): it gives the page no content
+   frame and does not know the --a4-* tokens, so the article brings its width and, in dark mode, the dark values of
+   components.css */
+html[data-exp-theme] .exp-doc-tags {
+    box-sizing: border-box;
+    max-width: 80rem;
+    margin: 0 auto;
+    padding: var(--a4-space-5) var(--a4-space-4);
+    color: var(--a4-ink);
+}
+html[data-exp-theme="dark"] {
+    color-scheme: dark;
+}
+html[data-exp-theme="dark"] .exp-doc-tags {
+    --a4-accent-press: #ff8a4c;
+    --a4-accent-text: #ff9a5c;
+    --a4-accent-soft: rgba(242, 106, 33, 0.18);
+    --a4-on-accent-hover: #0e1218;
+    --a4-ring: #ff9a5c;
+    --a4-ink: #e8ebf0;
+    --a4-muted: #a3abb9;
+    --a4-line: #3a4456;
+    --a4-line-strong: #55617a;
+    --a4-soft: #29313e;
+    --a4-card: #1e242f;
+    --a4-surface: #1a1f29;
+    --a4-zebra: #232a36;
+    --a4-head-bg: #323b4d;
+    --a4-field: #121720;
+    --a4-field-line: #7a85a0;
+    --a4-code-bg: #0e1218;
+    --a4-ok: #86efac;
+    --a4-ok-bg: rgba(34, 197, 94, 0.14);
+    --a4-warn: #fcd34d;
+    --a4-warn-bg: rgba(245, 158, 11, 0.14);
+    --a4-bad: #fca5a5;
+    --a4-bad-bg: rgba(239, 68, 68, 0.15);
+    --a4-bad-hover: #fecaca;
+    --a4-info: #93b4f5;
+    --a4-info-bg: rgba(59, 130, 246, 0.15);
+    --a4-shadow-s: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
