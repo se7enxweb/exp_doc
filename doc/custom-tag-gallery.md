@@ -15,7 +15,7 @@ hand: they are generated from the installation, so a tag added to the kernel app
 | What | Source |
 |---|---|
 | The tags, their families, attributes, outputs, aliases and flags | The kernel's custom tag registry (`expCustomTagRegistry`, Exponential 6.0.15 and later) |
-| The example of a tag | The first `xml` code block below `## Example` on the tag's reference page (`doc/eng-us/reference/custom-tags/<id>.md`, or one folder below it). A tag without a page gets an example built from its definition: each attribute with its default, or a valid value of its type |
+| The example of a tag | The first `xml` code block below `## Stored form` (or `## Example`) on the tag's page in the help center (`doc/eng-us/customtags/<id>.md` or `doc/eng-us/reference/custom-tags/<id>.md`, or one folder below either). A tag without a page gets an example built from its definition: each attribute with its default, or a valid value of its type |
 | The rendered outputs | The example rendered live through the kernel's XHTML output handler in the output contexts `web`, `email`, `print` and `feed`, and the structured form the REST and GraphQL APIs give |
 | The roadmap | `share/customtags/roadmap.json`; the status of each tag is worked out live against the registry |
 

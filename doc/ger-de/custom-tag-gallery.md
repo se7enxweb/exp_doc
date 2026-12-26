@@ -16,7 +16,7 @@ Aktualisierung der Site.
 | Was | Quelle |
 |---|---|
 | Die Tags, ihre Familien, Attribute, Ausgaben, Aliasse und Merkmale | Die Custom-Tag-Registry des Kernels (`expCustomTagRegistry`, ab Exponential 6.0.15) |
-| Das Beispiel eines Tags | Der erste `xml`-Codeblock unter `## Example` auf der Referenzseite des Tags (`doc/eng-us/reference/custom-tags/<id>.md` oder einen Ordner darunter). Ein Tag ohne Seite bekommt ein aus seiner Definition erzeugtes Beispiel: jedes Attribut mit seinem Standardwert oder einem gültigen Wert seines Typs |
+| Das Beispiel eines Tags | Der erste `xml`-Codeblock unter `## Stored form` (oder `## Example`) auf der Seite des Tags in der Hilfe (`doc/eng-us/customtags/<id>.md` oder `doc/eng-us/reference/custom-tags/<id>.md`, oder einen Ordner darunter). Ein Tag ohne Seite bekommt ein aus seiner Definition erzeugtes Beispiel: jedes Attribut mit seinem Standardwert oder einem gültigen Wert seines Typs |
 | Die dargestellten Ausgaben | Das Beispiel, live durch den XHTML-Ausgabehandler des Kernels in den Ausgabekontexten `web`, `email`, `print` und `feed` dargestellt, und die strukturierte Form der REST- und GraphQL-APIs |
 | Die Roadmap | `share/customtags/roadmap.json`; der Status jedes Tags wird live gegen die Registry bestimmt |
 

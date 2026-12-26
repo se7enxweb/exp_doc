@@ -7,9 +7,9 @@
  *
  * - the tags, their attributes, outputs, aliases and flags from the kernel's custom tag registry
  *   (expCustomTagRegistry, Exponential 6.0.15 and later; without it the views say the library is not installed);
- * - the example of each tag: the first ```xml block below "## Example" of the tag's reference page in the help center
- *   (doc/eng-us/reference/custom-tags/), or, for a tag without a page, an example built from its definition (each
- *   attribute's default, or a valid value of its type);
+ * - the example of each tag: the first ```xml block below "## Stored form" (or "## Example") of the tag's page in the
+ *   help center (doc/eng-us/customtags/ or doc/eng-us/reference/custom-tags/, or one folder below either), or, for a
+ *   tag without a page, an example built from its definition (each attribute's default, or a valid value of its type);
  * - each output rendered live from that example through the kernel's XHTML output handler, in the context web,
  *   email, print and feed, and the structured form the REST and GraphQL APIs give;
  * - the roadmap from share/customtags/roadmap.json (the planned tags, public fields only), its status worked out
@@ -250,7 +250,7 @@ class expDocCustomTags
     public static function example( $definition )
     {
         $page = self::referencePage( $definition->name() );
-        if ( $page && preg_match( '/^##\s+Example\b.*?^```xml\s*\n(.*?)^```/ms', $page['text'], $m ) )
+        if ( $page && preg_match( '/^##\s+(?:Stored form|Example)\b.*?^```xml\s*\n(.*?)^```/ms', $page['text'], $m ) )
         {
             $xml = trim( $m[1] );
             $body = self::body( $xml );
@@ -262,8 +262,8 @@ class expDocCustomTags
     }
 
     /**
-     * The reference page of a tag in the kernel's help (doc/eng-us/reference/custom-tags/<name>.md, or one folder
-     * below it, as the families file them).
+     * The page of a tag in the kernel's help: doc/eng-us/customtags/<name>.md or doc/eng-us/reference/custom-tags/<name>.md,
+     * or one folder below either, as the families file them.
      *
      * @param string $name
      * @return array|null array( text, url )
@@ -272,8 +272,9 @@ class expDocCustomTags
     {
         if ( !preg_match( '/^[a-z][a-z0-9_]*$/', $name ) )
             return null;
-        $base = 'doc/eng-us/reference/custom-tags';
-        $files = array_merge( array( $base . '/' . $name . '.md' ), (array)glob( $base . '/*/' . $name . '.md' ) );
+        $files = array();
+        foreach ( array( 'doc/eng-us/customtags', 'doc/eng-us/reference/custom-tags' ) as $base )
+            $files = array_merge( $files, array( $base . '/' . $name . '.md' ), (array)glob( $base . '/*/' . $name . '.md' ) );
         foreach ( $files as $file )
         {
             if ( is_file( $file ) )
