@@ -12,7 +12,7 @@
         <p class="exp-doc-tags-links"><a class="a4-btn" href={$roadmap_uri|ezurl}>{'Roadmap'|i18n( 'design/exp_doc/customtags' )}</a></p>
     </header>
 {if $available|not}
-    <p class="a4-card exp-doc-tags-empty">{'The custom tag library is part of Exponential 6.0.15. This site shows it once it runs that version.'|i18n( 'design/exp_doc/customtags' )}</p>
+    <p class="a4-card exp-doc-tags-empty">{'The custom tag library is in development. This site shows it as soon as its kernel has it.'|i18n( 'design/exp_doc/customtags' )}</p>
 {else}
     <nav class="exp-doc-tags-families" aria-label="{'Families'|i18n( 'design/exp_doc/customtags' )|wash}">
         <ul class="a4-plain exp-doc-tags-family-list">

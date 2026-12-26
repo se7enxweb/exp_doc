@@ -2179,8 +2179,8 @@
         <translation>Suche zurücksetzen</translation>
     </message>
     <message>
-        <source>Coming in %version</source>
-        <translation>Kommt mit %version</translation>
+        <source>Written, in development</source>
+        <translation>Geschrieben, in Entwicklung</translation>
     </message>
     <message>
         <source>Consent facade</source>
@@ -2391,8 +2391,8 @@
         <translation>Nur Text</translation>
     </message>
     <message>
-        <source>The custom tag library is part of Exponential 6.0.15. This site shows it once it runs that version.</source>
-        <translation>Die Custom-Tag-Bibliothek ist Teil von Exponential 6.0.15. Diese Website zeigt sie, sobald sie mit dieser Version läuft.</translation>
+        <source>The custom tag library is in development. This site shows it as soon as its kernel has it.</source>
+        <translation>Die Custom-Tag-Bibliothek ist in Entwicklung. Diese Website zeigt sie, sobald ihr Kernel sie hat.</translation>
     </message>
     <message>
         <source>The custom tags planned for the Exponential library: one tag for each purpose, drawn from a survey of other systems, schema.org and industry kits. A tag shows as available as soon as it is part of the kernel.</source>

@@ -27,7 +27,7 @@ class ExpDocCustomTagGalleryTest extends \PHPUnit\Framework\TestCase
     public function testABuiltExampleIsValidForItsDefinition()
     {
         if ( !class_exists( 'expCustomTagRegistry' ) )
-            $this->markTestSkipped( 'The kernel has no custom tag registry (Exponential 6.0.15 and later)' );
+            $this->markTestSkipped( 'The kernel has no custom tag registry' );
         $registry = expCustomTagRegistry::fromBlocks( array(
             'CustomTagSettings' => array( 'AvailableCustomTags' => array( 'gallery_probe' ) ),
             'gallery_probe' => array( 'Label' => 'Probe', 'Description' => 'A probe.', 'Family' => 'layout', 'Since' => '6.0.15',
@@ -59,7 +59,7 @@ class ExpDocCustomTagGalleryTest extends \PHPUnit\Framework\TestCase
         $file = json_decode( (string)file_get_contents( dirname( __DIR__ ) . '/share/customtags/roadmap.json' ), true );
         $this->assertIsArray( $file );
         $this->assertNotEmpty( $file['tags'] );
-        $fields = array( 'id', 'label', 'purpose', 'family', 'placement', 'next_release', 'interactive', 'third_party', 'schema_org', 'kits' );
+        $fields = array( 'id', 'label', 'purpose', 'family', 'placement', 'written', 'interactive', 'third_party', 'schema_org', 'kits' );
         $ids = array();
         foreach ( $file['tags'] as $tag )
         {

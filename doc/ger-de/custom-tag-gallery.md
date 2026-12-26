@@ -15,12 +15,12 @@ Aktualisierung der Site.
 
 | Was | Quelle |
 |---|---|
-| Die Tags, ihre Familien, Attribute, Ausgaben, Aliasse und Merkmale | Die Custom-Tag-Registry des Kernels (`expCustomTagRegistry`, ab Exponential 6.0.15) |
+| Die Tags, ihre Familien, Attribute, Ausgaben, Aliasse und Merkmale | Die Custom-Tag-Registry des Kernels (`expCustomTagRegistry`) |
 | Das Beispiel eines Tags | Der erste `xml`-Codeblock unter `## Stored form` (oder `## Example`) auf der Seite des Tags in der Hilfe (`doc/eng-us/customtags/<id>.md` oder `doc/eng-us/reference/custom-tags/<id>.md`, oder einen Ordner darunter). Ein Tag ohne Seite bekommt ein aus seiner Definition erzeugtes Beispiel: jedes Attribut mit seinem Standardwert oder einem gültigen Wert seines Typs |
 | Die dargestellten Ausgaben | Das Beispiel, live durch den XHTML-Ausgabehandler des Kernels in den Ausgabekontexten `web`, `email`, `print` und `feed` dargestellt, und die strukturierte Form der REST- und GraphQL-APIs |
 | Die Roadmap | `share/customtags/roadmap.json`; der Status jedes Tags wird live gegen die Registry bestimmt |
 
-Solange der Kernel die Custom-Tag-Bibliothek nicht hat, sagen beide Seiten, dass sie Teil von Exponential 6.0.15 ist.
+Solange der Kernel die Custom-Tag-Bibliothek nicht hat, sagt die Galerie, dass sie in Entwicklung ist.
 
 ## Die Seiten
 
@@ -33,9 +33,9 @@ Solange der Kernel die Custom-Tag-Bibliothek nicht hat, sagen beide Seiten, dass
   Hand, die Attribute mit Typen, Standardwerten und Regeln, und das Beispiel in jeder Ausgabe mit dem HTML, das sie
   ergibt. Ein Alias leitet auf sein Tag weiter.
 - **Die Roadmap** (`/custom-tags/roadmap`): die Anzahl je Status, ein Filter nach Familie und Status
-  (`(family)/<familie>`, `(status)/available|next|planned`) und die geplanten Tags mit ihrem Zweck. *Verfügbar*: Das
-  Tag ist Teil des Kernels (es verlinkt auf seine Galerieseite); *Kommt mit 6.0.15*: für die nächste Version geplant;
-  *Geplant*: später.
+  (`(family)/<familie>`, `(status)/available|written|planned`) und die geplanten Tags mit ihrem Zweck. *Verfügbar*: Das
+  Tag ist Teil des Kernels (es verlinkt auf seine Galerieseite); *Geschrieben, in Entwicklung*: Das
+  Tag ist geschrieben und noch nicht Teil des Kernels; *Geplant*: noch nicht geschrieben.
 
 Jeder Filter ist ein View-Parameter, nie ein Query-String: Die Formulare senden per POST, die View leitet auf die
 Adresse mit den Filtern weiter.
@@ -59,16 +59,16 @@ GET- und HEAD-Anfragen weiterleitet.
 ## Die Roadmap aktualisieren
 
 Der Plan liegt im Planungskatalog der Bibliothek. Die öffentliche Datei daraus neu erzeugen (nur öffentliche Felder:
-ID, Bezeichnung, Zweck, Familie, Platzierung, nächste Version, JavaScript, Drittanbieterdienst, schema.org-Typ,
+ID, Bezeichnung, Zweck, Familie, Platzierung, geschrieben oder nicht, JavaScript, Drittanbieterdienst, schema.org-Typ,
 Branchenpakete):
 
 ```bash
-python3 -I bin/python/customtag_roadmap.py <catalogue.json> --next-release 6.0.15 --written <written.tsv> > share/customtags/roadmap.json
+python3 -I bin/python/customtag_roadmap.py <catalogue.json> --written <written.tsv> > share/customtags/roadmap.json
 ```
 
-`--written` nennt die bereits für die nächste Version geschriebenen Tags (ID und, durch Tabulatoren getrennt,
+`--written` nennt die bereits geschriebenen Tags, die noch in Entwicklung sind (ID und, durch Tabulatoren getrennt,
 Bezeichnung, Beschreibung, Familie, Platzierung, JavaScript- und Drittanbieter-Merkmal): Nur diese zählen als
-„kommt mit der nächsten Version“, und ein geschriebenes Tag, das der Plan nicht kennt, wird ergänzt. Sobald ein Tag
+„geschrieben, in Entwicklung“, und ein geschriebenes Tag, das der Plan nicht kennt, wird ergänzt. Sobald ein Tag
 Teil des Kernels ist, zeigt die Site es als verfügbar, egal was die Datei sagt.
 
 ## Styles

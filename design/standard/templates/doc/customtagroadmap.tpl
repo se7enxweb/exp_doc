@@ -1,11 +1,11 @@
 {* The custom tag roadmap (doc/customtagroadmap, modules/doc/customtagroadmap.php): the counts by status, the filter
    form (it posts, the view redirects to the list with the filters as view parameters), then the planned tags with
    their status, worked out against the kernel's custom tag registry. An available tag links to its gallery page.
-   Variables: tags, count, counts, families, family, status, generated, next_release, offset, limit, page_uri, base_uri,
+   Variables: tags, count, counts, families, family, status, generated, offset, limit, page_uri, base_uri,
    gallery_uri, view_parameters. *}
 {ezcss_require( array( 'exp-doc-customtags.css' ) )}
 {def $doc_statuses = hash( 'available', 'Available'|i18n( 'design/exp_doc/customtags' ),
-                           'next', 'Coming in %version'|i18n( 'design/exp_doc/customtags', '', hash( '%version', $next_release ) ),
+                           'written', 'Written, in development'|i18n( 'design/exp_doc/customtags' ),
                            'planned', 'Planned'|i18n( 'design/exp_doc/customtags' ) )}
 <article class="exp-doc-article exp-doc-tags exp-doc-tags-roadmap">
     <header class="exp-doc-tags-head">
@@ -16,7 +16,7 @@
 
     <ul class="a4-plain exp-doc-tags-counts">
         <li class="a4-card"><strong>{$counts.available}</strong> {$doc_statuses.available|wash}</li>
-        <li class="a4-card"><strong>{$counts.next}</strong> {$doc_statuses.next|wash}</li>
+        <li class="a4-card"><strong>{$counts.written}</strong> {$doc_statuses.written|wash}</li>
         <li class="a4-card"><strong>{$counts.planned}</strong> {$doc_statuses.planned|wash}</li>
     </ul>
 
