@@ -29,6 +29,7 @@
      $doc_choose_heading = true()
      $doc_choose_labels = hash( 'What', 'What it is'|i18n( 'design/exp_doc' ),
                                 'BestFor', 'Best for'|i18n( 'design/exp_doc' ),
+                                'Languages', 'Content languages'|i18n( 'design/exp_doc' ),
                                 'Stack', 'Kernel and stack'|i18n( 'design/exp_doc' ),
                                 'Admin', 'Editing and administration'|i18n( 'design/exp_doc' ),
                                 'Features', 'Key features'|i18n( 'design/exp_doc' ),
