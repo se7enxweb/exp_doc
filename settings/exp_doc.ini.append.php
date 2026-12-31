@@ -515,12 +515,14 @@ Display[]
 Display[exp-doc-page-products]=products
 Display[exp-doc-page-choose]=choose
 
-# One group per product, every key one short text: What (what it is), BestFor, Stack (kernel and framework), Admin
+# One group per product, every key one short text: What (what it is), BestFor, Languages (how many content languages; not shown when missing), Stack
+# (kernel and framework), Admin
 # (editing and administration), Features (the key features), PHP (the PHP versions it supports), Learning (what there
 # is to learn)
 [ChooseProduct_exponential]
 What=The complete content management system and application framework, maintained by 7x, and the line this help center documents
 BestFor=Structured content, several sites or several languages from one installation; agencies, hosting providers and developers who build without Symfony
+Languages=No fixed maximum in 6.0.15 (main branch): 62 of them can be the main language of content, every further one is a language for translations, switched on once with ./console exp:language:extra. 6.0.14 and older: at most 62
 Stack=The Exponential 6 kernel in plain PHP, no Symfony; SQLite, MySQL, MariaDB, PostgreSQL, MongoDB or Oracle
 Admin=The admin4 administration and the editor siteaccess, in more than 150 languages, with the help center built in
 Features=Customizable content model, versions and translations, roles and policies, multisite, a shop, workflows, REST and GraphQL, Exponential Layouts, Exponential Velocity
@@ -530,6 +532,7 @@ Learning=One stack: PHP and Exponential's templates; installs with two commands 
 [ChooseProduct_platform]
 What=The Symfony based family of Exponential: Legacy, Nexus and DXP, the free continuation of eZ Platform and Ibexa Open Source, with a release line for every platform generation from v2 to v6
 BestFor=Teams that build on Symfony
+Languages=At most 62 today, on all lines
 Stack=Symfony 3.4, 5.4, 7.4 LTS or 8 by generation (7x Synergy); the Exponential 6 kernel in Legacy and Nexus through the legacy bridge
 Admin=The platform's Symfony administration; Legacy and Nexus add the Exponential administration
 Features=By distribution: Exponential Platform Layouts in Nexus and in Legacy 4.6, 5.0 and 6.0; the Multi-Kernel Bridge for other applications next to the platform
@@ -539,6 +542,7 @@ Learning=Symfony, plus Exponential 6 where it is included
 [ChooseProduct_platform_legacy]
 What=A Symfony platform with a full Exponential 6 inside: two kernels share one database
 BestFor=Existing Exponential sites that want Symfony next to them, and teams that need both stacks at once
+Languages=At most 62 today, on all lines
 Stack=Five lines, one per platform generation: 2.5 (Symfony 3.4), 3.3 and 4.6 (Symfony 5.4), 5.0 (Symfony 7.4 LTS) and 6.0 (Symfony 8), each with the Exponential 6 kernel through the legacy bridge
 Admin=The Exponential administration next to the platform's Symfony administration
 Features=The Exponential 6 kernel next to the Symfony platform; Exponential Platform Layouts on the 4.6, 5.0 and 6.0 lines
@@ -548,6 +552,7 @@ Learning=Two stacks: Symfony and Exponential 6
 [ChooseProduct_platform_nexus]
 What=A finished website project: the Symfony platform with the media site, its designs and demo content, and Exponential 6 next to it on every line
 BestFor=Agencies and teams that want a complete website with demo content and a page builder in minutes
+Languages=At most 62 today, on all lines
 Stack=Five lines: 1.0.0.x (Symfony 3.4), 1.1.0.x and 1.2.0.x (Symfony 5.4), 1.3.0.x (Symfony 7.4 LTS) and Nexus 6 (Symfony 8); the Exponential 6 kernel through the legacy bridge on every line
 Admin=The platform's Symfony administration, the Exponential administration and the Exponential Platform Layouts page builder
 Features=Exponential Platform Layouts, Tags, the site API and the media site's demo content on SQLite, MariaDB, MySQL or PostgreSQL
@@ -557,6 +562,7 @@ Learning=Symfony and Exponential 6; always install with a version
 [ChooseProduct_platform_dxp]
 What=A Symfony-only digital experience platform, the free continuation of eZ Platform and Ibexa Open Source, on 7x packages from 2.5 to DXP v3.0
 BestFor=New Symfony projects, and teams leaving eZ Platform or Ibexa Open Source for current PHP
+Languages=At most 62 today, on all lines
 Stack=DXP v3.0 (Platform 6, Symfony 8), DXP 5.x (Platform v5, Symfony 7.4 LTS), 4.6, 3.3 and 2.5; the Exponential 6 kernel only on the Legacy Bridge lines
 Admin=The platform's admin UI
 Features=REST, GraphQL, the HTTP cache, Solr and core search

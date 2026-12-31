@@ -1753,6 +1753,18 @@
         <translation>Am besten für</translation>
     </message>
     <message>
+        <source>Content languages</source>
+        <translation>Inhaltssprachen</translation>
+    </message>
+    <message>
+        <source>No fixed maximum in 6.0.15 (main branch): 62 of them can be the main language of content, every further one is a language for translations, switched on once with ./console exp:language:extra. 6.0.14 and older: at most 62</source>
+        <translation>Keine feste Höchstzahl in 6.0.15 (Hauptzweig main): 62 davon können Hauptsprache von Inhalten sein, jede weitere ist eine Sprache für Übersetzungen, einmal eingeschaltet mit ./console exp:language:extra. 6.0.14 und älter: höchstens 62</translation>
+    </message>
+    <message>
+        <source>At most 62 today, on all lines</source>
+        <translation>Heute höchstens 62, auf allen Linien</translation>
+    </message>
+    <message>
         <source>Kernel and stack</source>
         <translation>Kernel und Stack</translation>
     </message>
